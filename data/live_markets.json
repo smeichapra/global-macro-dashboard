@@ -1,65 +1,65 @@
 [
   {
-    "Timestamp_IST": "2026-11-28 00:44:34",
-    "Asset_Code": "#NAME?",
-    "Asset_Name": "#ERROR!",
-    "Last_Price": 126.94,
-    "Prev_Close": 125.46,
-    "Change_Pct": 1.18,
-    "Trading_Signal": "Bullish (+)"
+    "Timestamp_IST": "2026-11-28 00:53:21",
+    "Asset_Code": "DXY_ETF",
+    "Asset_Name": "US Dollar Bullish Index (UUP)",
+    "Last_Price": 29.72,
+    "Prev_Close": 29.6,
+    "Change_Pct": 0.41,
+    "Trading_Signal": "Bullish USD (+)"
   },
   {
-    "Timestamp_IST": "2026-11-28 00:44:34",
-    "Asset_Code": "#NAME?",
-    "Asset_Name": "#ERROR!",
-    "Last_Price": 0,
-    "Prev_Close": 0,
-    "Change_Pct": 0,
-    "Trading_Signal": "#N/A"
+    "Timestamp_IST": "2026-11-28 00:53:21",
+    "Asset_Code": "GOLD",
+    "Asset_Name": "Gold Spot Proxy (GLD x 10.8)",
+    "Last_Price": 3611.52,
+    "Prev_Close": 3536.46,
+    "Change_Pct": 2.12,
+    "Trading_Signal": "Bullish Gold (+)"
   },
   {
-    "Timestamp_IST": "2026-11-28 00:44:34",
-    "Asset_Code": "#NAME?",
-    "Asset_Name": "#ERROR!",
-    "Last_Price": 0,
-    "Prev_Close": 0,
-    "Change_Pct": 0,
-    "Trading_Signal": "#N/A"
+    "Timestamp_IST": "2026-11-28 00:53:21",
+    "Asset_Code": "SILVER",
+    "Asset_Name": "Silver Spot Proxy (SLV x 1.09)",
+    "Last_Price": 42.95,
+    "Prev_Close": 40.44,
+    "Change_Pct": 6.2,
+    "Trading_Signal": "Bullish Silver (+)"
   },
   {
-    "Timestamp_IST": "2026-11-28 00:44:34",
-    "Asset_Code": "#NAME?",
-    "Asset_Name": "#ERROR!",
-    "Last_Price": 0,
-    "Prev_Close": 0,
-    "Change_Pct": 0,
-    "Trading_Signal": "#N/A"
+    "Timestamp_IST": "2026-11-28 00:53:21",
+    "Asset_Code": "GSR",
+    "Asset_Name": "Gold / Silver Ratio (GSR)",
+    "Last_Price": 84.09,
+    "Prev_Close": 87.45,
+    "Change_Pct": -3.84,
+    "Trading_Signal": "Neutral Zone"
   },
   {
-    "Timestamp_IST": "2026-11-28 00:44:34",
-    "Asset_Code": "#NAME?",
-    "Asset_Name": "#ERROR!",
+    "Timestamp_IST": "2026-11-28 00:53:21",
+    "Asset_Code": "CRUDE",
+    "Asset_Name": "WTI Crude Oil Proxy (USO)",
+    "Last_Price": 137.77,
+    "Prev_Close": 139.89,
+    "Change_Pct": -1.52,
+    "Trading_Signal": "Bearish Oil (-)"
+  },
+  {
+    "Timestamp_IST": "2026-11-28 00:53:21",
+    "Asset_Code": "USDINR",
+    "Asset_Name": "USD / INR Exchange Rate",
     "Last_Price": 92.99,
     "Prev_Close": 0,
     "Change_Pct": 0,
     "Trading_Signal": "#N/A"
   },
   {
-    "Timestamp_IST": "2026-11-28 00:44:34",
-    "Asset_Code": "#NAME?",
-    "Asset_Name": "#ERROR!",
-    "Last_Price": 0,
-    "Prev_Close": 0,
-    "Change_Pct": 0,
-    "Trading_Signal": "#N/A"
-  },
-  {
-    "Timestamp_IST": "2026-11-28 00:44:34",
-    "Asset_Code": "#NAME?",
-    "Asset_Name": "#ERROR!",
+    "Timestamp_IST": "2026-11-28 00:53:21",
+    "Asset_Code": "SENSEX",
+    "Asset_Name": "India BSE Sensex",
     "Last_Price": 83339.26,
     "Prev_Close": 84328.59,
     "Change_Pct": -1.17,
-    "Trading_Signal": "Bearish (-)"
+    "Trading_Signal": "Bearish India (-)"
   }
 ]
