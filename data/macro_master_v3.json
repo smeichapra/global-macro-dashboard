@@ -1,6 +1,70 @@
 {
-  "last_updated_ist": "2026-11-28 00:15:31",
-  "live_markets": [],
+  "last_updated_ist": "2026-11-28 00:44:37",
+  "live_markets": [
+    {
+      "Timestamp_IST": "2026-11-28 00:44:34",
+      "Asset_Code": "#NAME?",
+      "Asset_Name": "#ERROR!",
+      "Last_Price": 126.94,
+      "Prev_Close": 125.46,
+      "Change_Pct": 1.18,
+      "Trading_Signal": "Bullish (+)"
+    },
+    {
+      "Timestamp_IST": "2026-11-28 00:44:34",
+      "Asset_Code": "#NAME?",
+      "Asset_Name": "#ERROR!",
+      "Last_Price": 0,
+      "Prev_Close": 0,
+      "Change_Pct": 0,
+      "Trading_Signal": "#N/A"
+    },
+    {
+      "Timestamp_IST": "2026-11-28 00:44:34",
+      "Asset_Code": "#NAME?",
+      "Asset_Name": "#ERROR!",
+      "Last_Price": 0,
+      "Prev_Close": 0,
+      "Change_Pct": 0,
+      "Trading_Signal": "#N/A"
+    },
+    {
+      "Timestamp_IST": "2026-11-28 00:44:34",
+      "Asset_Code": "#NAME?",
+      "Asset_Name": "#ERROR!",
+      "Last_Price": 0,
+      "Prev_Close": 0,
+      "Change_Pct": 0,
+      "Trading_Signal": "#N/A"
+    },
+    {
+      "Timestamp_IST": "2026-11-28 00:44:34",
+      "Asset_Code": "#NAME?",
+      "Asset_Name": "#ERROR!",
+      "Last_Price": 92.99,
+      "Prev_Close": 0,
+      "Change_Pct": 0,
+      "Trading_Signal": "#N/A"
+    },
+    {
+      "Timestamp_IST": "2026-11-28 00:44:34",
+      "Asset_Code": "#NAME?",
+      "Asset_Name": "#ERROR!",
+      "Last_Price": 0,
+      "Prev_Close": 0,
+      "Change_Pct": 0,
+      "Trading_Signal": "#N/A"
+    },
+    {
+      "Timestamp_IST": "2026-11-28 00:44:34",
+      "Asset_Code": "#NAME?",
+      "Asset_Name": "#ERROR!",
+      "Last_Price": 83339.26,
+      "Prev_Close": 84328.59,
+      "Change_Pct": -1.17,
+      "Trading_Signal": "Bearish (-)"
+    }
+  ],
   "economic_calendar": [
     {
       "Event_Date": "2026-12-31",
