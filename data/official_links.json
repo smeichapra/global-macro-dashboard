@@ -1,0 +1,92 @@
+[
+  {
+    "Category": "Bullion & Options",
+    "Resource_Name": "World Gold Council",
+    "Description": "Central Bank Gold Reserves & Global Demand",
+    "Direct_URL": "https://gold.org"
+  },
+  {
+    "Category": "Bullion & Options",
+    "Resource_Name": "CME QuikStrike",
+    "Description": "Live Options Volatility, Skew & Open Interest",
+    "Direct_URL": "https://cmegroup.com"
+  },
+  {
+    "Category": "Base Metals",
+    "Resource_Name": "LME (London Metal Exchange)",
+    "Description": "Copper, Aluminium, Zinc & Base Metal Inventory",
+    "Direct_URL": "https://lme.com"
+  },
+  {
+    "Category": "Energy",
+    "Resource_Name": "OPEC",
+    "Description": "Monthly Oil Market Report (MOMR) & Quotas",
+    "Direct_URL": "https://opec.org"
+  },
+  {
+    "Category": "Energy",
+    "Resource_Name": "EIA (US Energy Info)",
+    "Description": "Weekly Crude Oil & Natural Gas Inventories",
+    "Direct_URL": "https://eia.gov"
+  },
+  {
+    "Category": "Commodities",
+    "Resource_Name": "World Bank Commodity Data",
+    "Description": "Global Pink Sheet Commodity Price Data",
+    "Direct_URL": "https://worldbank.org"
+  },
+  {
+    "Category": "Smart Money COT",
+    "Resource_Name": "CFTC Commitments of Traders",
+    "Description": "Official Weekly Hedge Fund Long/Short Positioning",
+    "Direct_URL": "https://cftc.gov"
+  },
+  {
+    "Category": "Economic Calendar",
+    "Resource_Name": "Forex Factory",
+    "Description": "High-Impact Live News, Actual & Forecast",
+    "Direct_URL": "https://forexfactory.com"
+  },
+  {
+    "Category": "Macro Data",
+    "Resource_Name": "Trading Economics",
+    "Description": "Global Economic Indicators, Consensus & Forecasts",
+    "Direct_URL": "https://tradingeconomics.com"
+  },
+  {
+    "Category": "Central Bank",
+    "Resource_Name": "Federal Reserve (FOMC)",
+    "Description": "Official FOMC Meeting Calendar & Dot Plot",
+    "Direct_URL": "https://federalreserve.gov"
+  },
+  {
+    "Category": "Macro Database",
+    "Resource_Name": "FRED (St. Louis Fed)",
+    "Description": "Official US Economic Time-Series Database",
+    "Direct_URL": "https://stlouisfed.org"
+  },
+  {
+    "Category": "Global Data",
+    "Resource_Name": "IMF DataMapper",
+    "Description": "World Economic Outlook & Global GDP Projections",
+    "Direct_URL": "https://imf.org"
+  },
+  {
+    "Category": "Global Data",
+    "Resource_Name": "World Bank Open Data",
+    "Description": "Country-by-Country Development & Macro Indicators",
+    "Direct_URL": "https://worldbank.org"
+  },
+  {
+    "Category": "Live Market",
+    "Resource_Name": "Yahoo Finance",
+    "Description": "Live Futures (GC, SI, DXY, CL, HG, Nifty 50)",
+    "Direct_URL": "https://yahoo.com"
+  },
+  {
+    "Category": "Macro Visuals & Data",
+    "Resource_Name": "Visual Capitalist",
+    "Description": "Global Economy Infographics, Debt, Commodities & Market Feeds",
+    "Direct_URL": "https://visualcapitalist.com"
+  }
+]
