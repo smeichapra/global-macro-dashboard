@@ -1,8 +1,8 @@
 {
-  "last_updated_ist": "2026-11-28 17:15:34",
+  "last_updated_ist": "2026-11-28 18:15:37",
   "live_markets": [
     {
-      "Timestamp_IST": "2026-11-28 17:15:30",
+      "Timestamp_IST": "2026-11-28 18:15:32",
       "Asset_Code": "DXY_ETF",
       "Asset_Name": "US Dollar Bullish Index (UUP)",
       "Last_Price": 29.72,
@@ -11,7 +11,7 @@
       "Trading_Signal": "Bullish USD (+)"
     },
     {
-      "Timestamp_IST": "2026-11-28 17:15:30",
+      "Timestamp_IST": "2026-11-28 18:15:32",
       "Asset_Code": "GOLD",
       "Asset_Name": "Gold Spot Proxy (GLD x 10.8)",
       "Last_Price": 3611.52,
@@ -20,7 +20,7 @@
       "Trading_Signal": "Bullish Gold (+)"
     },
     {
-      "Timestamp_IST": "2026-11-28 17:15:30",
+      "Timestamp_IST": "2026-11-28 18:15:32",
       "Asset_Code": "SILVER",
       "Asset_Name": "Silver Spot Proxy (SLV x 1.09)",
       "Last_Price": 42.95,
@@ -29,7 +29,7 @@
       "Trading_Signal": "Bullish Silver (+)"
     },
     {
-      "Timestamp_IST": "2026-11-28 17:15:30",
+      "Timestamp_IST": "2026-11-28 18:15:32",
       "Asset_Code": "GSR",
       "Asset_Name": "Gold / Silver Ratio (GSR)",
       "Last_Price": 84.09,
@@ -38,7 +38,7 @@
       "Trading_Signal": "Neutral Zone"
     },
     {
-      "Timestamp_IST": "2026-11-28 17:15:30",
+      "Timestamp_IST": "2026-11-28 18:15:32",
       "Asset_Code": "CRUDE",
       "Asset_Name": "WTI Crude Oil Proxy (USO)",
       "Last_Price": 137.77,
@@ -47,7 +47,7 @@
       "Trading_Signal": "Bearish Oil (-)"
     },
     {
-      "Timestamp_IST": "2026-11-28 17:15:30",
+      "Timestamp_IST": "2026-11-28 18:15:32",
       "Asset_Code": "USDINR",
       "Asset_Name": "USD / INR Exchange Rate",
       "Last_Price": 93,
@@ -56,7 +56,7 @@
       "Trading_Signal": "#N/A"
     },
     {
-      "Timestamp_IST": "2026-11-28 17:15:30",
+      "Timestamp_IST": "2026-11-28 18:15:32",
       "Asset_Code": "SENSEX",
       "Asset_Name": "India BSE Sensex",
       "Last_Price": 83339.26,
