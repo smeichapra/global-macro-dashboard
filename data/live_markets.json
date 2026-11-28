@@ -1,15 +1,15 @@
 [
   {
-    "Timestamp_IST": "2026-11-29 00:34:21",
+    "Timestamp_IST": "2026-11-29 00:47:21",
     "Asset_Code": "DXY_ETF",
-    "Asset_Name": "US Dollar Bullish Index (UUP)",
+    "Asset_Name": "US Dollar Index Proxy (UUP)",
     "Last_Price": 29.72,
     "Prev_Close": 29.6,
     "Change_Pct": 0.41,
     "Trading_Signal": "Bullish USD (+)"
   },
   {
-    "Timestamp_IST": "2026-11-29 00:34:21",
+    "Timestamp_IST": "2026-11-29 00:47:21",
     "Asset_Code": "GOLD",
     "Asset_Name": "Gold Spot Proxy (GLD x 10.8)",
     "Last_Price": 3611.52,
@@ -18,7 +18,7 @@
     "Trading_Signal": "Bullish Gold (+)"
   },
   {
-    "Timestamp_IST": "2026-11-29 00:34:21",
+    "Timestamp_IST": "2026-11-29 00:47:21",
     "Asset_Code": "SILVER",
     "Asset_Name": "Silver Spot Proxy (SLV x 1.09)",
     "Last_Price": 42.95,
@@ -27,7 +27,7 @@
     "Trading_Signal": "Bullish Silver (+)"
   },
   {
-    "Timestamp_IST": "2026-11-29 00:34:21",
+    "Timestamp_IST": "2026-11-29 00:47:21",
     "Asset_Code": "GSR",
     "Asset_Name": "Gold / Silver Ratio (GSR)",
     "Last_Price": 84.09,
@@ -36,7 +36,7 @@
     "Trading_Signal": "Neutral Zone"
   },
   {
-    "Timestamp_IST": "2026-11-29 00:34:21",
+    "Timestamp_IST": "2026-11-29 00:47:21",
     "Asset_Code": "CRUDE",
     "Asset_Name": "WTI Crude Oil Proxy (USO)",
     "Last_Price": 137.77,
@@ -45,16 +45,34 @@
     "Trading_Signal": "Bearish Oil (-)"
   },
   {
-    "Timestamp_IST": "2026-11-29 00:34:21",
+    "Timestamp_IST": "2026-11-29 00:47:21",
+    "Asset_Code": "COPPER",
+    "Asset_Name": "Copper Proxy (CPER)",
+    "Last_Price": 33.26,
+    "Prev_Close": 32.51,
+    "Change_Pct": 2.31,
+    "Trading_Signal": "Bullish Copper (+)"
+  },
+  {
+    "Timestamp_IST": "2026-11-29 00:47:21",
+    "Asset_Code": "NATGAS",
+    "Asset_Name": "Natural Gas Proxy (UNG)",
+    "Last_Price": 9.84,
+    "Prev_Close": 10.3,
+    "Change_Pct": -4.47,
+    "Trading_Signal": "Bearish Gas (-)"
+  },
+  {
+    "Timestamp_IST": "2026-11-29 00:47:21",
     "Asset_Code": "USDINR",
     "Asset_Name": "USD / INR Exchange Rate",
     "Last_Price": 93,
-    "Prev_Close": 0,
+    "Prev_Close": 93,
     "Change_Pct": 0,
-    "Trading_Signal": "#N/A"
+    "Trading_Signal": "INR Under Pressure"
   },
   {
-    "Timestamp_IST": "2026-11-29 00:34:21",
+    "Timestamp_IST": "2026-11-29 00:47:21",
     "Asset_Code": "SENSEX",
     "Asset_Name": "India BSE Sensex",
     "Last_Price": 83339.26,
