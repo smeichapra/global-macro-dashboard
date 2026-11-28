@@ -1,338 +1,412 @@
 [
   {
-    "Event_Date": "2026-12-31",
-    "Release_ID": 101,
+    "Event_Date": "2026-11-29",
+    "Short_Date": "29 Nov",
+    "Time_IST": "00:30",
     "Country": "USA",
     "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-30",
-    "Release_ID": 101,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-29",
-    "Release_ID": 101,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-28",
-    "Release_ID": 101,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-27",
-    "Release_ID": 101,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-26",
-    "Release_ID": 101,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-25",
-    "Release_ID": 101,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-24",
-    "Release_ID": 101,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-23",
-    "Release_ID": 101,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-23",
-    "Release_ID": 53,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "Gross Domestic Product (GDP)",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-23",
-    "Release_ID": 27,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "New Residential Construction (Housing Starts)",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-22",
-    "Release_ID": 101,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-21",
-    "Release_ID": 101,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-20",
-    "Release_ID": 101,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-19",
-    "Release_ID": 101,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-18",
-    "Release_ID": 101,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-17",
-    "Release_ID": 101,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-17",
-    "Release_ID": 27,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "New Residential Construction (Housing Starts)",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-16",
-    "Release_ID": 9,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "Advance Monthly Sales for Retail Trade",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-16",
-    "Release_ID": 101,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-16",
-    "Release_ID": 13,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "Industrial Production & Capacity Utilization",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-15",
-    "Release_ID": 101,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-15",
-    "Release_ID": 46,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "Producer Price Index (PPI)",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-14",
-    "Release_ID": 101,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-13",
-    "Release_ID": 101,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-12",
-    "Release_ID": 101,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-11",
-    "Release_ID": 101,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-10",
-    "Release_ID": 10,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "Consumer Price Index (CPI)",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-10",
-    "Release_ID": 101,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-09",
-    "Release_ID": 101,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-08",
-    "Release_ID": 101,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-07",
-    "Release_ID": 101,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-06",
-    "Release_ID": 101,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-05",
-    "Release_ID": 101,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-04",
-    "Release_ID": 50,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "Employment Situation (NFP & Unemployment)",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-04",
-    "Release_ID": 101,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-03",
-    "Release_ID": 101,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-02",
-    "Release_ID": 101,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
-  },
-  {
-    "Event_Date": "2026-12-01",
-    "Release_ID": 101,
-    "Country": "USA",
-    "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 29 Nov (00:30)",
+    "Is_Next_Event": "NEXT_MAJOR_EVENT"
   },
   {
     "Event_Date": "2026-11-30",
-    "Release_ID": 101,
+    "Short_Date": "30 Nov",
+    "Time_IST": "00:30",
     "Country": "USA",
     "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 30 Nov (00:30)",
+    "Is_Next_Event": "UPCOMING"
   },
   {
-    "Event_Date": "2026-11-29",
-    "Release_ID": 101,
+    "Event_Date": "2026-12-01",
+    "Short_Date": "01 Dec",
+    "Time_IST": "00:30",
     "Country": "USA",
     "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 01 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
   },
   {
-    "Event_Date": "2026-11-28",
-    "Release_ID": 101,
+    "Event_Date": "2026-12-02",
+    "Short_Date": "02 Dec",
+    "Time_IST": "00:30",
     "Country": "USA",
     "Impact": "High",
-    "Event_Name": "FOMC Press Release / Rate Decision",
-    "Key_Watch": "YES"
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 02 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-03",
+    "Short_Date": "03 Dec",
+    "Time_IST": "00:30",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 03 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-04",
+    "Short_Date": "04 Dec",
+    "Time_IST": "00:30",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 04 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-04",
+    "Short_Date": "04 Dec",
+    "Time_IST": "19:00",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "US NFP & Unemployment",
+    "KPI_Display_Badge": "📅 04 Dec (19:00)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-05",
+    "Short_Date": "05 Dec",
+    "Time_IST": "00:30",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 05 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-06",
+    "Short_Date": "06 Dec",
+    "Time_IST": "00:30",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 06 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-07",
+    "Short_Date": "07 Dec",
+    "Time_IST": "00:30",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 07 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-08",
+    "Short_Date": "08 Dec",
+    "Time_IST": "00:30",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 08 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-09",
+    "Short_Date": "09 Dec",
+    "Time_IST": "00:30",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 09 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-10",
+    "Short_Date": "10 Dec",
+    "Time_IST": "00:30",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 10 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-10",
+    "Short_Date": "10 Dec",
+    "Time_IST": "19:00",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "US CPI Inflation",
+    "KPI_Display_Badge": "📅 10 Dec (19:00)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-11",
+    "Short_Date": "11 Dec",
+    "Time_IST": "00:30",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 11 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-12",
+    "Short_Date": "12 Dec",
+    "Time_IST": "00:30",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 12 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-13",
+    "Short_Date": "13 Dec",
+    "Time_IST": "00:30",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 13 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-14",
+    "Short_Date": "14 Dec",
+    "Time_IST": "00:30",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 14 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-15",
+    "Short_Date": "15 Dec",
+    "Time_IST": "00:30",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 15 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-15",
+    "Short_Date": "15 Dec",
+    "Time_IST": "19:00",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "US PPI Inflation",
+    "KPI_Display_Badge": "📅 15 Dec (19:00)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-16",
+    "Short_Date": "16 Dec",
+    "Time_IST": "00:30",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 16 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-16",
+    "Short_Date": "16 Dec",
+    "Time_IST": "19:00",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "US Retail Sales",
+    "KPI_Display_Badge": "📅 16 Dec (19:00)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-16",
+    "Short_Date": "16 Dec",
+    "Time_IST": "19:45",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "Industrial Production",
+    "KPI_Display_Badge": "📅 16 Dec (19:45)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-17",
+    "Short_Date": "17 Dec",
+    "Time_IST": "00:30",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 17 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-17",
+    "Short_Date": "17 Dec",
+    "Time_IST": "19:00",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "Housing Starts & Permits",
+    "KPI_Display_Badge": "📅 17 Dec (19:00)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-18",
+    "Short_Date": "18 Dec",
+    "Time_IST": "00:30",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 18 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-19",
+    "Short_Date": "19 Dec",
+    "Time_IST": "00:30",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 19 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-20",
+    "Short_Date": "20 Dec",
+    "Time_IST": "00:30",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 20 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-21",
+    "Short_Date": "21 Dec",
+    "Time_IST": "00:30",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 21 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-22",
+    "Short_Date": "22 Dec",
+    "Time_IST": "00:30",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 22 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-23",
+    "Short_Date": "23 Dec",
+    "Time_IST": "00:30",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 23 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-23",
+    "Short_Date": "23 Dec",
+    "Time_IST": "19:00",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "US Real GDP Growth",
+    "KPI_Display_Badge": "📅 23 Dec (19:00)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-23",
+    "Short_Date": "23 Dec",
+    "Time_IST": "19:00",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "Housing Starts & Permits",
+    "KPI_Display_Badge": "📅 23 Dec (19:00)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-24",
+    "Short_Date": "24 Dec",
+    "Time_IST": "00:30",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 24 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-25",
+    "Short_Date": "25 Dec",
+    "Time_IST": "00:30",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 25 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-26",
+    "Short_Date": "26 Dec",
+    "Time_IST": "00:30",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 26 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-27",
+    "Short_Date": "27 Dec",
+    "Time_IST": "00:30",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 27 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-28",
+    "Short_Date": "28 Dec",
+    "Time_IST": "00:30",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 28 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-29",
+    "Short_Date": "29 Dec",
+    "Time_IST": "00:30",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 29 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-30",
+    "Short_Date": "30 Dec",
+    "Time_IST": "00:30",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 30 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
+  },
+  {
+    "Event_Date": "2026-12-31",
+    "Short_Date": "31 Dec",
+    "Time_IST": "00:30",
+    "Country": "USA",
+    "Impact": "High",
+    "Event_Name": "FOMC Rate Decision",
+    "KPI_Display_Badge": "📅 31 Dec (00:30)",
+    "Is_Next_Event": "UPCOMING"
   }
 ]
