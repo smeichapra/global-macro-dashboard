@@ -214,7 +214,7 @@
     "Short_Date": "16 Dec",
     "Time_IST": "19:00",
     "Country": "USA",
-    "Impact": "High",
+    "Impact": "Medium",
     "Event_Name": "US Retail Sales",
     "KPI_Display_Badge": "📅 16 Dec (19:00)",
     "Is_Next_Event": "UPCOMING"
@@ -224,7 +224,7 @@
     "Short_Date": "16 Dec",
     "Time_IST": "19:45",
     "Country": "USA",
-    "Impact": "High",
+    "Impact": "Low",
     "Event_Name": "Industrial Production",
     "KPI_Display_Badge": "📅 16 Dec (19:45)",
     "Is_Next_Event": "UPCOMING"
@@ -244,7 +244,7 @@
     "Short_Date": "17 Dec",
     "Time_IST": "19:00",
     "Country": "USA",
-    "Impact": "High",
+    "Impact": "Medium",
     "Event_Name": "Housing Starts & Permits",
     "KPI_Display_Badge": "📅 17 Dec (19:00)",
     "Is_Next_Event": "UPCOMING"
@@ -324,7 +324,7 @@
     "Short_Date": "23 Dec",
     "Time_IST": "19:00",
     "Country": "USA",
-    "Impact": "High",
+    "Impact": "Medium",
     "Event_Name": "Housing Starts & Permits",
     "KPI_Display_Badge": "📅 23 Dec (19:00)",
     "Is_Next_Event": "UPCOMING"
