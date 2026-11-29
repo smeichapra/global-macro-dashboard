@@ -11,7 +11,8 @@
     "Event_Result": "Beat",
     "Event_Shock": -1,
     "Conviction_Score": 1,
-    "Actionable_MCX_Trade": "TACTICAL (50% Lot)"
+    "Actionable_MCX_Trade": "TACTICAL (50% Lot)",
+    "Direct_NSE_Stock_Impact": "Muthoot/Manappuram (Short on US Beat); Titan Margins"
   },
   {
     "Commodity": "SILVER (COMEX)",
@@ -25,7 +26,8 @@
     "Event_Result": "Beat",
     "Event_Shock": -1,
     "Conviction_Score": 1,
-    "Actionable_MCX_Trade": "TACTICAL (50% Lot)"
+    "Actionable_MCX_Trade": "TACTICAL (50% Lot)",
+    "Direct_NSE_Stock_Impact": "Hindustan Zinc & Vedanta (Follows Gold + Industrial)"
   },
   {
     "Commodity": "COPPER #1 (COMEX)",
@@ -39,7 +41,8 @@
     "Event_Result": "Miss",
     "Event_Shock": -1,
     "Conviction_Score": -1,
-    "Actionable_MCX_Trade": "TACTICAL (50% Lot)"
+    "Actionable_MCX_Trade": "TACTICAL (50% Lot)",
+    "Direct_NSE_Stock_Impact": "HindCopper (Short on Miss) vs Polycab/KEI (Long)"
   },
   {
     "Commodity": "ALUMINIUM (MWP)",
@@ -53,7 +56,8 @@
     "Event_Result": "Neutral",
     "Event_Shock": 0,
     "Conviction_Score": 0,
-    "Actionable_MCX_Trade": "WAIT / MIXED SIGNALS"
+    "Actionable_MCX_Trade": "WAIT / MIXED SIGNALS",
+    "Direct_NSE_Stock_Impact": "Hindalco, NALCO & Vedanta (75% Aluminium Link)"
   },
   {
     "Commodity": "WTI CRUDE OIL",
@@ -67,7 +71,8 @@
     "Event_Result": "Miss",
     "Event_Shock": -1,
     "Conviction_Score": -3,
-    "Actionable_MCX_Trade": "HIGH CONVICTION SHORT (100% Lot)"
+    "Actionable_MCX_Trade": "HIGH CONVICTION SHORT (100% Lot)",
+    "Direct_NSE_Stock_Impact": "ONGC/Oil India (Long on Crude Up) vs IndiGo/Paints"
   },
   {
     "Commodity": "NATURAL GAS",
@@ -81,6 +86,7 @@
     "Event_Result": "Beat",
     "Event_Shock": 1,
     "Conviction_Score": 1,
-    "Actionable_MCX_Trade": "TACTICAL (50% Lot)"
+    "Actionable_MCX_Trade": "TACTICAL (50% Lot)",
+    "Direct_NSE_Stock_Impact": "GAIL, IGL, MGL & Gujarat Gas (Input Cost Sensitivity)"
   }
 ]
