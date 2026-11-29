@@ -1,0 +1,38 @@
+[
+  {
+    "Scenario_Driver": "1. US 10Y Treasury Yield (%)",
+    "Current_Baseline": 4.85,
+    "Shock_Input": 0.25,
+    "Simulated_Level": 5.1,
+    "Gold_Silver_Impact": "BEARISH Gold/Silver (Opportunity Cost Up)",
+    "Inflation_Energy_Impact": "Tighter Financial Conditions; Growth Moderates",
+    "Nifty_INR_Impact": "FII Outflow Risk; Nifty Banks/IT Caution"
+  },
+  {
+    "Scenario_Driver": "2. US Dollar Index (DXY Proxy)",
+    "Current_Baseline": 29.72,
+    "Shock_Input": 1,
+    "Simulated_Level": 30.72,
+    "Gold_Silver_Impact": "BEARISH COMEX Gold & Copper",
+    "Inflation_Energy_Impact": "Global Imported Inflation Rises in EM",
+    "Nifty_INR_Impact": "USD/INR Weakens; IT/Pharma Gain"
+  },
+  {
+    "Scenario_Driver": "3. WTI Crude Oil ($/bbl Proxy)",
+    "Current_Baseline": 137.77,
+    "Shock_Input": 10,
+    "Simulated_Level": 147.77,
+    "Gold_Silver_Impact": "Inflation Hedge Demand Supports Gold",
+    "Inflation_Energy_Impact": "HIGH ENERGY INFLATION (+0.35% India CPI)",
+    "Nifty_INR_Impact": "LONG: ONGC, Oil India | SHORT: IndiGo, Asian Paints"
+  },
+  {
+    "Scenario_Driver": "4. US CPI Inflation Surprise (%)",
+    "Current_Baseline": 0,
+    "Shock_Input": 0.2,
+    "Simulated_Level": 0.2,
+    "Gold_Silver_Impact": "Hawkish Fed -> Short-Term Gold Cap",
+    "Inflation_Energy_Impact": "Energy & Core Goods Sticky Above Target",
+    "Nifty_INR_Impact": "USD/INR Under Pressure; Defensive Tilt"
+  }
+]
