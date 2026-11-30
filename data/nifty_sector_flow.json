@@ -1,6 +1,6 @@
 [
   {
-    "Date": "2026-11-30T08:00:00.000Z",
+    "Date": "2026-12-01T08:00:00.000Z",
     "Sector": "Banking",
     "Ticker": "NSE:NIFTY_BANK",
     "Close": 0,
@@ -12,7 +12,7 @@
     "Signal": "Buying"
   },
   {
-    "Date": "2026-11-30T08:00:00.000Z",
+    "Date": "2026-12-01T08:00:00.000Z",
     "Sector": "IT",
     "Ticker": "NSE:CNXIT",
     "Close": 0,
@@ -24,7 +24,7 @@
     "Signal": "Buying"
   },
   {
-    "Date": "2026-11-30T08:00:00.000Z",
+    "Date": "2026-12-01T08:00:00.000Z",
     "Sector": "Energy",
     "Ticker": "NSE:CNXENERGY",
     "Close": 0,
@@ -36,7 +36,7 @@
     "Signal": "Buying"
   },
   {
-    "Date": "2026-11-30T08:00:00.000Z",
+    "Date": "2026-12-01T08:00:00.000Z",
     "Sector": "Auto",
     "Ticker": "NSE:CNXAUTO",
     "Close": 0,
@@ -48,7 +48,7 @@
     "Signal": "Buying"
   },
   {
-    "Date": "2026-11-30T08:00:00.000Z",
+    "Date": "2026-12-01T08:00:00.000Z",
     "Sector": "FMCG",
     "Ticker": "NSE:CNXFMCG",
     "Close": 0,
@@ -60,7 +60,7 @@
     "Signal": "Buying"
   },
   {
-    "Date": "2026-11-30T08:00:00.000Z",
+    "Date": "2026-12-01T08:00:00.000Z",
     "Sector": "Pharma",
     "Ticker": "NSE:CNXPHARMA",
     "Close": 0,
@@ -72,7 +72,7 @@
     "Signal": "Buying"
   },
   {
-    "Date": "2026-11-30T08:00:00.000Z",
+    "Date": "2026-12-01T08:00:00.000Z",
     "Sector": "Metal",
     "Ticker": "NSE:CNXMETAL",
     "Close": 0,
@@ -84,7 +84,7 @@
     "Signal": "Buying"
   },
   {
-    "Date": "2026-11-30T08:00:00.000Z",
+    "Date": "2026-12-01T08:00:00.000Z",
     "Sector": "Infra",
     "Ticker": "NSE:CNXINFRA",
     "Close": 0,
@@ -96,7 +96,7 @@
     "Signal": "Buying"
   },
   {
-    "Date": "2026-11-30T08:00:00.000Z",
+    "Date": "2026-12-01T08:00:00.000Z",
     "Sector": "Realty",
     "Ticker": "NSE:CNXREALTY",
     "Close": 0,
