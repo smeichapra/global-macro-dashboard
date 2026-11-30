@@ -1,0 +1,44 @@
+[
+  {
+    "Asset_1": "Gold",
+    "Asset_2": "DXY",
+    "Correlation": -0.82,
+    "Relationship": "Strong Negative",
+    "Indian_Market_Impact": "DXY Surge Caps MCX Gold & Titan"
+  },
+  {
+    "Asset_1": "Gold",
+    "Asset_2": "US 10Y Yield",
+    "Correlation": -0.78,
+    "Relationship": "Strong Negative",
+    "Indian_Market_Impact": "Falling Yields Trigger Bullion Rally"
+  },
+  {
+    "Asset_1": "Copper",
+    "Asset_2": "China PMI",
+    "Correlation": 0.76,
+    "Relationship": "Strong Positive",
+    "Indian_Market_Impact": "China PMI > 50 Boosts HindCopper & Vedanta"
+  },
+  {
+    "Asset_1": "Nifty IT",
+    "Asset_2": "NASDAQ 100",
+    "Correlation": 0.86,
+    "Relationship": "Strong Positive",
+    "Indian_Market_Impact": "Direct Gap-Up Cue for TCS, Infy & HCLTech"
+  },
+  {
+    "Asset_1": "Nifty Bank",
+    "Asset_2": "US 10Y Yield",
+    "Correlation": -0.74,
+    "Relationship": "Strong Negative",
+    "Indian_Market_Impact": "Yields Spike Triggers FII Selling in HDFC/ICICI"
+  },
+  {
+    "Asset_1": "Brent Crude",
+    "Asset_2": "Paints & Aviation",
+    "Correlation": -0.75,
+    "Relationship": "Strong Negative",
+    "Indian_Market_Impact": "Crude Fall Boosts IndiGo, Asian Paints & OMCs"
+  }
+]
