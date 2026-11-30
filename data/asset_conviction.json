@@ -1,0 +1,57 @@
+[
+  {
+    "Asset": "Gold (COMEX / MCX)",
+    "DXY_Score": 1,
+    "Yield_Score": 1,
+    "CFTC_Score": 2,
+    "PMI_Score": 1,
+    "Inflation_Score": 2,
+    "Total_Score": 7,
+    "Signal": "Bullish",
+    "PowerBI_Display": "Gold (COMEX / MCX) 7/10 Bullish"
+  },
+  {
+    "Asset": "Silver (COMEX / MCX)",
+    "DXY_Score": 1,
+    "Yield_Score": 1,
+    "CFTC_Score": 2,
+    "PMI_Score": 2,
+    "Inflation_Score": 2,
+    "Total_Score": 8,
+    "Signal": "Bullish",
+    "PowerBI_Display": "Silver (COMEX / MCX) 8/10 Bullish"
+  },
+  {
+    "Asset": "Copper (COMEX / MCX)",
+    "DXY_Score": 2,
+    "Yield_Score": 2,
+    "CFTC_Score": 1,
+    "PMI_Score": 2,
+    "Inflation_Score": 1,
+    "Total_Score": 8,
+    "Signal": "Bullish",
+    "PowerBI_Display": "Copper (COMEX / MCX) 8/10 Bullish"
+  },
+  {
+    "Asset": "Crude Oil (WTI / MCX)",
+    "DXY_Score": 1,
+    "Yield_Score": 1,
+    "CFTC_Score": 1,
+    "PMI_Score": 1,
+    "Inflation_Score": 1,
+    "Total_Score": 5,
+    "Signal": "Neutral",
+    "PowerBI_Display": "Crude Oil (WTI / MCX) 5/10 Neutral"
+  },
+  {
+    "Asset": "Nifty 50 (NSE India)",
+    "DXY_Score": 1,
+    "Yield_Score": 1,
+    "CFTC_Score": 2,
+    "PMI_Score": 2,
+    "Inflation_Score": 1,
+    "Total_Score": 7,
+    "Signal": "Bullish",
+    "PowerBI_Display": "Nifty 50 (NSE India) 7/10 Bullish"
+  }
+]
