@@ -1,69 +1,69 @@
 [
   {
-    "Timestamp_IST": "2026-12-01 00:02:43",
+    "Timestamp_IST": "2026-12-01 00:19:09",
     "Asset_Code": "DXY_ETF",
     "Asset_Name": "US Dollar Index Proxy (UUP)",
-    "Last_Price": 29.84,
+    "Last_Price": 29.85,
     "Prev_Close": 29.72,
-    "Change_Pct": 0.4,
+    "Change_Pct": 0.44,
     "Trading_Signal": "Bullish USD (+)"
   },
   {
-    "Timestamp_IST": "2026-12-01 00:02:43",
+    "Timestamp_IST": "2026-12-01 00:19:09",
     "Asset_Code": "GOLD",
     "Asset_Name": "Gold Spot Proxy (GLD x 10.8)",
-    "Last_Price": 3600.07,
+    "Last_Price": 3596.62,
     "Prev_Close": 3611.52,
-    "Change_Pct": -0.32,
+    "Change_Pct": -0.41,
     "Trading_Signal": "Bearish Gold (-)"
   },
   {
-    "Timestamp_IST": "2026-12-01 00:02:43",
+    "Timestamp_IST": "2026-12-01 00:19:09",
     "Asset_Code": "SILVER",
     "Asset_Name": "Silver Spot Proxy (SLV x 1.09)",
-    "Last_Price": 42.49,
+    "Last_Price": 42.35,
     "Prev_Close": 42.95,
-    "Change_Pct": -1.07,
+    "Change_Pct": -1.4,
     "Trading_Signal": "Bearish Silver (-)"
   },
   {
-    "Timestamp_IST": "2026-12-01 00:02:43",
+    "Timestamp_IST": "2026-12-01 00:19:09",
     "Asset_Code": "GSR",
     "Asset_Name": "Gold / Silver Ratio (GSR)",
-    "Last_Price": 84.73,
+    "Last_Price": 84.93,
     "Prev_Close": 84.09,
-    "Change_Pct": 0.76,
+    "Change_Pct": 1,
     "Trading_Signal": "Neutral Zone"
   },
   {
-    "Timestamp_IST": "2026-12-01 00:02:43",
+    "Timestamp_IST": "2026-12-01 00:19:09",
     "Asset_Code": "CRUDE",
     "Asset_Name": "WTI Crude Oil Proxy (USO)",
-    "Last_Price": 138.52,
+    "Last_Price": 138.39,
     "Prev_Close": 137.77,
-    "Change_Pct": 0.54,
+    "Change_Pct": 0.45,
     "Trading_Signal": "Bullish Oil (+)"
   },
   {
-    "Timestamp_IST": "2026-12-01 00:02:43",
+    "Timestamp_IST": "2026-12-01 00:19:09",
     "Asset_Code": "COPPER",
     "Asset_Name": "Copper Proxy (CPER)",
-    "Last_Price": 32.94,
+    "Last_Price": 32.88,
     "Prev_Close": 33.26,
-    "Change_Pct": -0.96,
+    "Change_Pct": -1.14,
     "Trading_Signal": "Bearish Copper (-)"
   },
   {
-    "Timestamp_IST": "2026-12-01 00:02:43",
+    "Timestamp_IST": "2026-12-01 00:19:09",
     "Asset_Code": "NATGAS",
     "Asset_Name": "Natural Gas Proxy (UNG)",
-    "Last_Price": 9.5,
+    "Last_Price": 9.47,
     "Prev_Close": 9.84,
-    "Change_Pct": -3.46,
+    "Change_Pct": -3.76,
     "Trading_Signal": "Bearish Gas (-)"
   },
   {
-    "Timestamp_IST": "2026-12-01 00:02:43",
+    "Timestamp_IST": "2026-12-01 00:19:09",
     "Asset_Code": "USDINR",
     "Asset_Name": "USD / INR Exchange Rate",
     "Last_Price": 92.29,
@@ -72,7 +72,7 @@
     "Trading_Signal": "INR Under Pressure"
   },
   {
-    "Timestamp_IST": "2026-12-01 00:02:43",
+    "Timestamp_IST": "2026-12-01 00:19:09",
     "Asset_Code": "SENSEX",
     "Asset_Name": "India BSE Sensex",
     "Last_Price": 85021.02,
