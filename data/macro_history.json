@@ -30612,6 +30612,18 @@
     "Unit": "%"
   },
   {
+    "Date": "2026-11-27",
+    "Indicator_ID": "US_10Y_YIELD",
+    "Hierarchy_Stage": "5. End with Policy (YDG)",
+    "Economic_Side": "Policy Side",
+    "Indicator_Name": "US 10-Year Treasury Yield",
+    "Country": "USA",
+    "Actual_Value": 4.94,
+    "Previous_Value": 4.85,
+    "Change": 0.09,
+    "Unit": "%"
+  },
+  {
     "Date": "2022-01-01",
     "Indicator_ID": "IN_CPI_INDEX",
     "Hierarchy_Stage": "5. End with Policy (YDG)",
