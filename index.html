@@ -3,403 +3,97 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SMEI Chapra • Global Macro & Cross-Market Intelligence Terminal v2.0</title>
-  <script src="https://tailwindcss.com"></script>
-  <script src="https://jsdelivr.net"></script>
+  <title>SMEI Chapra • Global Macro & Trading Terminal v2.0</title>
   <style>
-    body { background-color: #1B1625; color: #FFFFFF; font-family: 'Segoe UI', system-ui, sans-serif; }
-    .card { background-color: #2E2638; border: 1px solid #453A54; border-radius: 12px; }
-    .ticker-bar { background-color: #120E19; border-bottom: 1px solid #3B314E; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: #1B1625; color: #FFFFFF; font-family: 'Segoe UI', system-ui, sans-serif; line-height: 1.4; }
+    .ticker { background: #120E19; border-bottom: 1px solid #3B314E; padding: 8px 18px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; font-size: 12px; }
+    .ticker-items { display: flex; flex-wrap: wrap; gap: 14px; font-weight: 600; }
     .gold { color: #F4D25A; }
     .bull { color: #4AC5BB; }
     .bear { color: #E044A7; }
-    .tab-btn { transition: all 0.2s; border-bottom: 3px solid transparent; color: #CBD5E1; }
-    .tab-btn.active { background-color: #2E2638; color: #F4D25A; border-bottom: 3px solid #F4D25A; }
-    input[type=range] { accent-color: #F4D25A; }
+    .muted { color: #94A3B8; }
+    .badge { padding: 4px 10px; border-radius: 99px; font-weight: 700; font-size: 11px; background: rgba(244,210,90,0.15); border: 1px solid #F4D25A; color: #F4D25A; }
+    .btn { padding: 5px 12px; border-radius: 6px; border: 1px solid #4AC5BB; background: rgba(74,197,187,0.15); color: #4AC5BB; font-weight: 700; font-size: 11px; cursor: pointer; }
+    .btn:hover { background: rgba(74,197,187,0.3); }
+    header { padding: 16px 24px; border-bottom: 1px solid #3B314E; display: grid; grid-template-columns: 1.6fr 1fr; gap: 16px; align-items: center; }
+    @media(max-width: 900px) { header { grid-template-columns: 1fr; } }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .logo-circle { width: 48px; height: 48px; border-radius: 50%; background: #0B0910; border: 2px solid #F4D25A; display: flex; align-items: center; justify-content: center; font-weight: 900; color: #F4D25A; font-size: 13px; flex-shrink: 0; }
+    .brand h1 { font-size: 19px; font-weight: 800; letter-spacing: 0.4px; }
+    .verdict-card { background: #2E2638; border: 1px solid #453A54; border-left: 4px solid #F4D25A; border-radius: 10px; padding: 10px 14px; font-size: 12px; }
+    nav { background: #15111D; padding: 0 24px; border-bottom: 1px solid #3B314E; display: flex; flex-wrap: wrap; gap: 6px; }
+    .tab-btn { background: transparent; border: none; border-bottom: 3px solid transparent; color: #CBD5E1; padding: 11px 16px; font-size: 13px; font-weight: 700; cursor: pointer; }
+    .tab-btn.active { background: #2E2638; color: #F4D25A; border-bottom: 3px solid #F4D25A; border-radius: 8px 8px 0 0; }
+    main { max-width: 1560px; margin: 0 auto; padding: 20px 24px; }
+    .page { display: none; }
+    .page.active { display: block; }
+    .grid-5 { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin-bottom: 20px; }
+    .grid-8 { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-bottom: 20px; }
+    .grid-2 { display: grid; grid-template-columns: 1.4fr 1fr; gap: 18px; margin-bottom: 20px; }
+    .grid-equal { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 20px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top: 16px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+    @media(max-width: 950px) { .grid-2, .grid-equal { grid-template-columns: 1fr; } }
+    .card { background: #2E2638; border: 1px solid #453A54; border-radius: 12px; padding: 16px; margin-bottom: 18px; }
+    .card-title { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; }
+    .kpi-val { font-size: 26px; font-weight: 800; color: #F4D25A; margin: 4px 0; }
+    table { width: 100%; border-collapse: collapse; font-size: 12px; }
+    th { text-align: left; color: #94A3B8; padding: 8px 6px; border-bottom: 1px solid #453A54; font-weight: 700; }
+    td { padding: 8px 6px; border-bottom: 1px solid rgba(255,255,255,0.06); }
+    .num { text-align: right; }
+    .pill { padding: 2px 8px; border-radius: 5px; font-size: 11px; font-weight: 700; display: inline-block; }
+    .pill-bull { background: rgba(74,197,187,0.18); color: #4AC5BB; }
+    .pill-bear { background: rgba(224,68,167,0.18); color: #E044A7; }
+    .pill-gold { background: rgba(244,210,90,0.18); color: #F4D25A; }
+    select, input[type=range] { background: #1B1625; color: #FFF; border: 1px solid #453A54; border-radius: 6px; padding: 5px 8px; font-size: 12px; }
+    input[type=range] { width: 100%; accent-color: #F4D25A; padding: 0; }
+    .bar-bg { width: 100%; height: 10px; background: #1B1625; border-radius: 6px; overflow: hidden; margin-top: 5px; }
+    .bar-fill { height: 100%; border-radius: 6px; }
+    .drawer { position: fixed; top: 0; right: 0; width: 360px; max-width: 92vw; height: 100vh; background: #261F30; border-left: 2px solid #F4D25A; padding: 18px; overflow-y: auto; z-index: 999; display: none; box-shadow: -10px 0 30px rgba(0,0,0,0.7); }
+    .drawer.open { display: block; }
+    .link-box { display: block; text-decoration: none; background: #1B1625; border: 1px solid #453A54; border-radius: 8px; padding: 10px 12px; margin-bottom: 10px; }
+    .link-box:hover { border-color: #F4D25A; }
+    svg.chart-svg { width: 100%; height: 220px; background: #1B1625; border-radius: 8px; padding: 8px; }
   </style>
 </head>
-<body class="min-h-screen flex flex-col">
+<body>
 
-  <!-- TOP LIVE TICKER & 1-HR COUNTDOWN -->
-  <div class="ticker-bar px-4 py-2 flex flex-wrap items-center justify-between text-xs gap-2">
-    <div id="topTicker" class="flex flex-wrap items-center gap-3 font-semibold">
-      <span class="gold">⚡ SYNCING SMEI LIVE FEEDS...</span>
-    </div>
-    <div class="flex items-center gap-2">
-      <span id="countdownBadge" class="px-3 py-1 rounded-full bg-amber-500/20 border border-amber-400 text-amber-300 font-bold">
-        ⏳ NEXT EVENT: LOADING...
-      </span>
-      <button onclick="toggleResearchDrawer()" class="px-3 py-1 rounded bg-teal-500/20 border border-teal-400 text-teal-200 font-bold hover:bg-teal-500/30">
-        🔗 Research Hub (15)
-      </button>
-      <button onclick="loadAllData()" class="px-2.5 py-1 rounded bg-purple-500/20 border border-purple-400 text-purple-200 font-semibold hover:bg-purple-500/30">
-        ↻ Sync
-      </button>
+  <!-- TOP LIVE TICKER -->
+  <div class="ticker">
+    <div id="topTicker" class="ticker-items"><span class="gold">⚡ LOADING LIVE MARKETS...</span></div>
+    <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+      <span id="nextEventBadge" class="badge">⏳ NEXT EVENT: SYNCING...</span>
+      <button class="btn" onclick="toggleDrawer()">🔗 Research Hub (15)</button>
+      <button class="btn" style="border-color:#F4D25A; color:#F4D25A;" onclick="initTerminal()">↻ Refresh</button>
     </div>
   </div>
 
-  <!-- HEADER + TOP-RIGHT AI VERDICT CARD -->
-  <header class="px-6 py-4 border-b border-purple-900/50 grid grid-cols-1 lg:grid-cols-3 gap-4 items-center">
-    <div class="lg:col-span-2 flex items-center gap-3">
-      <div class="h-12 w-12 rounded-full bg-black border-2 border-amber-400 flex items-center justify-center font-extrabold gold text-sm shadow-lg shrink-0">
-        SMEI
-      </div>
+  <!-- HEADER + AI VERDICT CARD -->
+  <header>
+    <div class="brand">
+      <div class="logo-circle">SMEI</div>
       <div>
-        <h1 class="text-lg md:text-xl font-extrabold tracking-wide text-white">
-          SMEI CHAPRA <span class="gold">MACRO &amp; TRADING</span> TERMINAL <span class="text-xs px-2 py-0.5 rounded bg-amber-400/20 gold">v2.0</span>
-        </h1>
-        <p class="text-xs text-gray-400" id="lastUpdated">Auto-Synced with GitHub Cloud &amp; FRED/CFTC Live Engines</p>
+        <h1>SMEI CHAPRA <span class="gold">MACRO &amp; TRADING</span> TERMINAL <span class="pill pill-gold">v2.0</span></h1>
+        <p id="syncStatus" class="muted" style="font-size:12px;">Connected to GitHub Cloud Feed • Institutional Intelligence</p>
       </div>
     </div>
-
-    <!-- UNIVERSAL AI VERDICT CARD (EVERY PAGE TOP-RIGHT) -->
-    <div id="aiVerdictCard" class="card p-3 border-l-4 border-amber-400 text-xs">
-      <div class="flex items-center justify-between font-bold mb-1">
+    <div class="verdict-card">
+      <div style="display:flex; justify-content:space-between; font-weight:800; margin-bottom:4px;">
         <span class="gold">🤖 SMEI AI VERDICT</span>
-        <span id="aiRegimeBadge" class="px-2 py-0.5 rounded bg-teal-500/20 bull">LOADING...</span>
+        <span id="aiRegime" class="pill pill-bull">LOADING...</span>
       </div>
-      <div id="aiBiasRow" class="font-semibold text-white mb-1">Gold: - | USD: - | Risk: -</div>
-      <div id="aiSummaryText" class="text-gray-300 text-[11px] leading-snug">Connecting to live macro regime engine...</div>
+      <div id="aiBias" style="font-weight:700; margin-bottom:3px;">Gold: - | USD: - | Risk: -</div>
+      <div id="aiSummary" class="muted" style="font-size:11px;">Loading real-time regime assessment...</div>
     </div>
   </header>
 
-  <!-- 6-PAGE COMMERCIAL NAVIGATION -->
-  <nav class="px-6 pt-2 border-b border-purple-900/40 flex flex-wrap gap-2 text-xs md:text-sm font-bold bg-[#16121E]">
-    <button onclick="switchTab('p1', this)" class="tab-btn active px-4 py-2.5 rounded-t">1. Market Pulse</button>
-    <button onclick="switchTab('p2', this)" class="tab-btn px-4 py-2.5 rounded-t">2. Macro &amp; Lead-Lag Lab</button>
-    <button onclick="switchTab('p3', this)" class="tab-btn px-4 py-2.5 rounded-t">3. Country 360°</button>
-    <button onclick="switchTab('p4', this)" class="tab-btn px-4 py-2.5 rounded-t">4. Smart Money &amp; Conviction</button>
-    <button onclick="switchTab('p5', this)" class="tab-btn px-4 py-2.5 rounded-t">5. Scenario Lab</button>
-    <button onclick="switchTab('p6', this)" class="tab-btn px-4 py-2.5 rounded-t">6. Nifty Radar Pro</button>
+  <!-- 6-PAGE NAVIGATION -->
+  <nav>
+    <button class="tab-btn active" onclick="openPage('p1', this)">1. Market Pulse</button>
+    <button class="tab-btn" onclick="openPage('p2', this)">2. Macro &amp; Lead-Lag Lab</button>
+    <button class="tab-btn" onclick="openPage('p3', this)">3. Country 360°</button>
+    <button class="tab-btn" onclick="openPage('p4', this)">4. Smart Money &amp; Conviction</button>
+    <button class="tab-btn" onclick="openPage('p5', this)">5. Scenario Lab</button>
+    <button class="tab-btn" onclick="openPage('p6', this)">6. Nifty Radar Pro</button>
   </nav>
-
-  <!-- MAIN WORKSPACE -->
-  <main class="flex-1 p-6 max-w-[1600px] w-full mx-auto space-y-6">
-
-    <!-- PAGE 1: MARKET PULSE -->
-    <section id="p1" class="space-y-6">
-      <div id="kpiGrid" class="grid grid-cols-2 md:grid-cols-5 gap-4"></div>
-      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-        <div class="lg:col-span-2 card p-4">
-          <h2 class="text-sm font-bold uppercase gold mb-3">YDG Policy Core: US 10Y Treasury Yield vs Fed Funds Rate (%)</h2>
-          <div class="h-72"><canvas id="ydgChart"></canvas></div>
-        </div>
-        <div class="card p-4">
-          <h2 class="text-sm font-bold uppercase bull mb-3">Live Cross-Market &amp; Crypto Signals</h2>
-          <div class="overflow-x-auto max-h-72">
-            <table class="w-full text-xs text-left">
-              <thead class="text-gray-400 border-b border-gray-700">
-                <tr><th class="py-1.5">Asset</th><th class="py-1.5 text-right">Price</th><th class="py-1.5 text-right">Chg %</th><th class="py-1.5 text-right">Signal</th></tr>
-              </thead>
-              <tbody id="liveTableBody" class="divide-y divide-gray-800"></tbody>
-            </table>
-          </div>
-        </div>
-      </div>
-      <div class="card p-4">
-        <h2 class="text-sm font-bold uppercase gold mb-3">Upcoming FOMC &amp; High-Impact Economic Calendar</h2>
-        <div class="overflow-x-auto max-h-60">
-          <table class="w-full text-xs text-left">
-            <thead class="text-gray-400 border-b border-gray-700">
-              <tr><th class="py-2">Date</th><th class="py-2">Time (IST)</th><th class="py-2">Event</th><th class="py-2">Impact</th><th class="py-2">Assets Affected</th><th class="py-2">Trading Playbook</th></tr>
-            </thead>
-            <tbody id="calTableBody" class="divide-y divide-gray-800"></tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <!-- PAGE 2: MACRO INTELLIGENCE & LEAD-LAG LAB -->
-    <section id="p2" class="hidden space-y-6">
-      <div class="card p-4">
-        <h2 class="text-sm font-bold uppercase gold mb-3">🚀 Lead-Lag Intelligence Engine (Leading Indicator → Lagging Asset)</h2>
-        <div class="overflow-x-auto">
-          <table class="w-full text-xs text-left">
-            <thead class="text-gray-400 border-b border-gray-700">
-              <tr><th class="py-2">Leading Indicator</th><th class="py-2">Lagging Asset</th><th class="py-2">Typical Lag</th><th class="py-2">Corr</th><th class="py-2">Current Lead Signal</th><th class="py-2">Predicted Next Move</th></tr>
-            </thead>
-            <tbody id="leadLagBody" class="divide-y divide-gray-800"></tbody>
-          </table>
-        </div>
-      </div>
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <div class="card p-4">
-          <div class="flex justify-between items-center mb-3">
-            <h3 class="text-sm font-bold uppercase bull">Historical Indicator Explorer (2022–2026)</h3>
-            <select id="indSelect" onchange="renderCustomHistoryChart()" class="bg-[#1B1625] border border-purple-700 text-xs rounded px-2 py-1 text-white"></select>
-          </div>
-          <div class="h-64"><canvas id="historyChart"></canvas></div>
-        </div>
-        <div class="card p-4">
-          <h3 class="text-sm font-bold uppercase gold mb-3">Cross-Asset Correlation &amp; India Impact Matrix</h3>
-          <div class="overflow-x-auto">
-            <table class="w-full text-xs text-left">
-              <thead class="text-gray-400 border-b border-gray-700">
-                <tr><th class="py-2">Pair</th><th class="py-2 text-center">Corr</th><th class="py-2">Relationship</th><th class="py-2">Indian Market Impact</th></tr>
-              </thead>
-              <tbody id="corrBody" class="divide-y divide-gray-800"></tbody>
-            </table>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PAGE 3: COUNTRY 360° & RANKING -->
-    <section id="p3" class="hidden space-y-6">
-      <div class="card p-4 flex flex-wrap items-center justify-between gap-4">
-        <div>
-          <h2 class="text-base font-bold gold">SOVEREIGN COUNTRY 360° &amp; STRENGTH RANKING ENGINE</h2>
-          <p class="text-xs text-gray-400">Select a country to inspect GDP, CPI, PMI, Policy Rate, 10Y Yield, Forex &amp; Gold Reserves</p>
-        </div>
-        <div id="countryBtns" class="flex flex-wrap gap-2"></div>
-      </div>
-      <div id="countryKpis" class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-8 gap-3"></div>
-      <div id="countryBiasBanner" class="card p-4 border-l-4 border-teal-400"></div>
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <div class="card p-4">
-          <h3 class="text-sm font-bold uppercase gold mb-3">Global Country Strength Ranking (0–100 Score)</h3>
-          <div class="h-60"><canvas id="countryRankChart"></canvas></div>
-        </div>
-        <div class="card p-4">
-          <h3 class="text-sm font-bold uppercase bull mb-3">Central Bank Gold Reserves (World Gold Council - Tonnes)</h3>
-          <div class="h-60"><canvas id="goldResChart"></canvas></div>
-        </div>
-      </div>
-    </section>
-    <!-- PAGE 4: SMART MONEY & CONVICTION -->
-    <section id="p4" class="hidden space-y-6">
-      <div class="card p-4">
-        <h2 class="text-sm font-bold uppercase gold mb-3">🎯 Multi-Factor Asset Conviction Scorecard (Out of 10)</h2>
-        <div id="convictionCards" class="grid grid-cols-1 md:grid-cols-5 gap-4"></div>
-      </div>
-      <div class="card p-4">
-        <h2 class="text-sm font-bold uppercase bull mb-3">🏦 Direct CFTC Commitments of Traders (COT) — Institutional Positioning</h2>
-        <div class="overflow-x-auto">
-          <table class="w-full text-xs text-left">
-            <thead class="text-gray-400 border-b border-gray-700">
-              <tr><th class="py-2">Contract</th><th class="py-2">Date</th><th class="py-2 text-right">Open Interest</th><th class="py-2 text-right">NonComm Long</th><th class="py-2 text-right">NonComm Short</th><th class="py-2 text-right">Net Speculative</th><th class="py-2 text-right">Weekly Chg</th><th class="py-2 text-right">CFTC Bias</th></tr>
-            </thead>
-            <tbody id="cftcLiveBody" class="divide-y divide-gray-800"></tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <!-- PAGE 5: SCENARIO LAB (WHAT-IF SIMULATOR) -->
-    <section id="p5" class="hidden space-y-6">
-      <div class="card p-5 space-y-4">
-        <div class="flex justify-between items-center">
-          <div>
-            <h2 class="text-base font-bold gold">⚡ INTERACTIVE YDG, DXY, CRUDE &amp; CPI SHOCK SIMULATOR</h2>
-            <p class="text-xs text-gray-400">Move the sliders to test real-time cross-asset &amp; Indian market impact</p>
-          </div>
-          <button onclick="resetSliders()" class="px-3 py-1 rounded bg-purple-700/50 text-xs font-bold">Reset Shocks</button>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
-          <div class="bg-[#1B1625] p-3 rounded border border-purple-900">
-            <div class="flex justify-between text-xs font-bold mb-1"><span>US 10Y Yield Shock</span><span id="lblY" class="gold">+0.00%</span></div>
-            <input type="range" id="sY" min="-1" max="1" step="0.05" value="0" oninput="runSim()" class="w-full" />
-          </div>
-          <div class="bg-[#1B1625] p-3 rounded border border-purple-900">
-            <div class="flex justify-between text-xs font-bold mb-1"><span>DXY Dollar Shock</span><span id="lblD" class="bull">+0.0%</span></div>
-            <input type="range" id="sD" min="-5" max="5" step="0.5" value="0" oninput="runSim()" class="w-full" />
-          </div>
-          <div class="bg-[#1B1625] p-3 rounded border border-purple-900">
-            <div class="flex justify-between text-xs font-bold mb-1"><span>WTI Crude Oil ($/bbl)</span><span id="lblC" class="gold">$0</span></div>
-            <input type="range" id="sC" min="-20" max="25" step="1" value="0" oninput="runSim()" class="w-full" />
-          </div>
-          <div class="bg-[#1B1625] p-3 rounded border border-purple-900">
-            <div class="flex justify-between text-xs font-bold mb-1"><span>US CPI Surprise</span><span id="lblI" class="bear">+0.00%</span></div>
-            <input type="range" id="sI" min="-0.5" max="0.5" step="0.05" value="0" oninput="runSim()" class="w-full" />
-          </div>
-        </div>
-        <div id="simResults" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
-      </div>
-    </section>
-
-    <!-- PAGE 6: NIFTY RADAR PRO -->
-    <section id="p6" class="hidden space-y-6">
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <div class="card p-4">
-          <h2 class="text-sm font-bold uppercase gold mb-3">Institutional Sector Money Flow (3-Day / 5-Day Buying &amp; Selling)</h2>
-          <div class="h-72"><canvas id="niftyFlowChart"></canvas></div>
-        </div>
-        <div class="card p-4">
-          <h2 class="text-sm font-bold uppercase bull mb-3">NSE Sector Delivery % &amp; Institutional Action</h2>
-          <div class="overflow-x-auto">
-            <table class="w-full text-xs text-left">
-              <thead class="text-gray-400 border-b border-gray-700">
-                <tr><th class="py-2">Sector</th><th class="py-2 text-right">Delivery %</th><th class="py-2">Trend</th><th class="py-2 text-center">Days</th><th class="py-2">FII / DII Flow</th></tr>
-              </thead>
-              <tbody id="niftyTableBody" class="divide-y divide-gray-800"></tbody>
-            </table>
-          </div>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- RIGHT SIDEBAR POPUP: RESEARCH HUB (15 OFFICIAL LINKS) -->
-  <aside id="researchDrawer" class="fixed top-0 right-0 h-full w-80 md:w-96 bg-[#2E2638] border-l border-amber-400/50 shadow-2xl p-5 z-50 hidden overflow-y-auto">
-    <div class="flex items-center justify-between border-b border-gray-700 pb-3 mb-4">
-      <h2 class="text-sm font-extrabold gold">🔗 OFFICIAL RESEARCH &amp; DATA HUB</h2>
-      <button onclick="toggleResearchDrawer()" class="text-gray-400 hover:text-white font-bold text-lg">✕</button>
-    </div>
-    <div id="drawerLinksList" class="space-y-2.5"></div>
-  </aside>
-
-  <script>
-    const GH = "https://githubusercontent.com";
-    let DB = { live:[], hist:[], cal:[], c360:[], cftc:[], ll:[], flow:[], conv:[], corr:[], ai:[], links:[] };
-    let charts = {}, activeCountry = "India";
-
-    async function loadAllData() {
-      const fetchJ = f => fetch(GH + f + "?t=" + Date.now()).then(r => r.json()).catch(() => []);
-      const [live, hist, cal, c360, cftc, ll, flow, conv, corr, ai, links] = await Promise.all([
-        fetchJ("live_markets.json"), fetchJ("macro_history.json"), fetchJ("economic_calendar.json"),
-        fetchJ("country_360.json"), fetchJ("cftc_live_all_assets.json"), fetchJ("lead_lag_engine.json"),
-        fetchJ("nifty_sector_flow.json"), fetchJ("asset_conviction.json"), fetchJ("correlation_matrix.json"),
-        fetchJ("ai_market_verdict.json"), fetchJ("official_links.json")
-      ]);
-      DB = { live, hist, cal, c360, cftc, ll, flow, conv, corr, ai, links };
-      document.getElementById("lastUpdated").innerText = "Live Cloud Synced: " + new Date().toLocaleTimeString() + " IST";
-      renderAll();
-    }
-
-    function switchTab(id, btn) {
-      ["p1","p2","p3","p4","p5","p6"].forEach(p => document.getElementById(p).classList.add("hidden"));
-      document.getElementById(id).classList.remove("hidden");
-      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
-      btn.classList.add("active");
-    }
-
-    function toggleResearchDrawer() {
-      document.getElementById("researchDrawer").classList.toggle("hidden");
-    }
-
-    function renderAll() {
-      // AI Verdict
-      if (DB.ai.length) {
-        const v = DB.ai[0];
-        document.getElementById("aiRegimeBadge").innerText = v.Market_Regime + " (" + v.Risk_Mode + ")";
-        document.getElementById("aiBiasRow").innerText = v.Gold_Bias + "  |  " + v.USD_Bias;
-        document.getElementById("aiSummaryText").innerText = v.Summary;
-      }
-      // Top Ticker & Countdown
-      if (DB.live.length) {
-        document.getElementById("topTicker").innerHTML = DB.live.map(x => {
-          const up = x.Change_Pct >= 0;
-          return `<span>${x.Asset_Code}: <b class="text-white">${x.Last_Price}</b> <span class="${up?'bull':'bear'}">(${up?'+':''}${Number(x.Change_Pct).toFixed(2)}%)</span></span>`;
-        }).join('<span class="text-gray-600">|</span>');
-
-        const kpiCodes = ["GOLD", "GSR", "DXY_ETF", "CRUDE", "USDINR"];
-        document.getElementById("kpiGrid").innerHTML = DB.live.filter(x => kpiCodes.includes(x.Asset_Code)).map(c => {
-          const up = c.Change_Pct >= 0;
-          return `<div class="card p-4"><div class="text-xs text-gray-400 font-bold">${c.Asset_Name}</div><div class="text-2xl font-extrabold gold my-1">${Number(c.Last_Price).toLocaleString()}</div><div class="text-xs flex justify-between"><span class="${up?'bull':'bear'} font-bold">${up?'▲ +':'▼ '}${Number(c.Change_Pct).toFixed(2)}%</span><span class="text-gray-300">${c.Trading_Signal}</span></div></div>`;
-        }).join("");
-
-        document.getElementById("liveTableBody").innerHTML = DB.live.map(r => {
-          const up = r.Change_Pct >= 0;
-          return `<tr><td class="py-1.5 font-semibold">${r.Asset_Name}</td><td class="py-1.5 text-right font-bold gold">${r.Last_Price}</td><td class="py-1.5 text-right font-bold ${up?'bull':'bear'}">${up?'+':''}${Number(r.Change_Pct).toFixed(2)}%</td><td class="py-1.5 text-right text-[11px]">${r.Trading_Signal}</td></tr>`;
-        }).join("");
-      }
-      // Calendar
-      if (DB.cal.length) {
-        document.getElementById("countdownBadge").innerText = DB.cal[0].KPI_Display_Badge + " • " + DB.cal[0].Event_Name;
-        document.getElementById("calTableBody").innerHTML = DB.cal.slice(0, 12).map(e => `<tr><td class="py-1.5 font-mono">${e.Short_Date}</td><td class="py-1.5">${e.Time_IST}</td><td class="py-1.5 font-bold">${e.Event_Name}</td><td class="py-1.5"><span class="px-2 py-0.5 rounded ${e.Expected_Impact==='High'?'bg-pink-500/20 bear':'bg-amber-500/20 gold'}">${e.Expected_Impact}</span></td><td class="py-1.5 text-gray-300">${e.Asset_Affected}</td><td class="py-1.5 bull">${e.Trading_Bias}</td></tr>`).join("");
-      }
-      // YDG & History Charts
-      if (DB.hist.length) {
-        const y10 = DB.hist.filter(x => x.Indicator_ID === "US_10Y_YIELD").slice(-40);
-        const fed = DB.hist.filter(x => x.Indicator_ID === "US_FED_RATE").slice(-40);
-        drawChart("ydgChart", "line", y10.map(x => x.Date), [
-          { label: "US 10Y Treasury Yield (%)", data: y10.map(x => x.Actual_Value), borderColor: "#F4D25A", tension: 0.3 },
-          { label: "Fed Funds Rate (%)", data: fed.map(x => x.Actual_Value), borderColor: "#4AC5BB", tension: 0.3 }
-        ]);
-        const uniq = [...new Map(DB.hist.map(i => [i.Indicator_ID, i])).values()];
-        const sel = document.getElementById("indSelect");
-        if (!sel.options.length) sel.innerHTML = uniq.map(u => `<option value="${u.Indicator_ID}">${u.Indicator_Name}</option>`).join("");
-        renderCustomHistoryChart();
-      }
-      // Lead-Lag & Correlation
-      document.getElementById("leadLagBody").innerHTML = DB.ll.map(l => `<tr><td class="py-2 font-bold gold">${l.Leading_Indicator}</td><td class="py-2 font-bold text-white">${l.Lagging_Asset}</td><td class="py-2 text-gray-300">${l.Typical_Lag}</td><td class="py-2 bull font-bold">${l.Correlation}</td><td class="py-2">${l.Current_Signal}</td><td class="py-2 font-bold bull">${l.Predicted_Next_Move}</td></tr>`).join("");
-      document.getElementById("corrBody").innerHTML = DB.corr.map(c => `<tr><td class="py-2 font-bold">${c.Asset_1} vs ${c.Asset_2}</td><td class="py-2 text-center font-bold ${c.Correlation>=0?'bull':'bear'}">${c.Correlation}</td><td class="py-2">${c.Relationship}</td><td class="py-2 text-gray-300">${c.Indian_Market_Impact}</td></tr>`).join("");
-
-      renderCountry360();
-      // Conviction & CFTC
-      document.getElementById("convictionCards").innerHTML = DB.conv.map(c => `<div class="bg-[#1B1625] p-3 rounded border border-purple-800"><div class="text-xs text-gray-400">${c.Asset}</div><div class="text-xl font-extrabold gold my-1">${c.Total_Score}/10</div><div class="text-xs font-bold ${c.Signal==='Bullish'?'bull':c.Signal==='Bearish'?'bear':'gold'}">${c.Signal}</div></div>`).join("");
-      document.getElementById("cftcLiveBody").innerHTML = DB.cftc.map(r => `<tr><td class="py-1.5 font-bold">${r.Contract_Name}</td><td class="py-1.5 text-gray-400">${r.Report_Date}</td><td class="py-1.5 text-right">${Number(r.Open_Interest).toLocaleString()}</td><td class="py-1.5 text-right">${Number(r.NonComm_Long).toLocaleString()}</td><td class="py-1.5 text-right">${Number(r.NonComm_Short).toLocaleString()}</td><td class="py-1.5 text-right font-bold ${r.Net_Speculative>=0?'bull':'bear'}">${Number(r.Net_Speculative).toLocaleString()}</td><td class="py-1.5 text-right font-bold ${r.Weekly_Net_Chg>=0?'bull':'bear'}">${Number(r.Weekly_Net_Chg).toLocaleString()}</td><td class="py-1.5 text-right font-bold">${r.CFTC_Bias}</td></tr>`).join("");
-
-      // Nifty Radar Pro
-      if (DB.flow.length) {
-        drawChart("niftyFlowChart", "bar", DB.flow.map(s => s.Sector), [{
-          label: "Institutional Consecutive Flow Days",
-          data: DB.flow.map(s => s.Daily_Trend === "Buying" ? s.Consecutive_Days : -s.Consecutive_Days),
-          backgroundColor: DB.flow.map(s => s.Daily_Trend === "Buying" ? "#4AC5BB" : "#E044A7")
-        }], true);
-        document.getElementById("niftyTableBody").innerHTML = DB.flow.map(s => `<tr><td class="py-2 font-bold">${s.Sector}</td><td class="py-2 text-right font-bold gold">${s.Delivery_Percent}%</td><td class="py-2 font-bold ${s.Daily_Trend==='Buying'?'bull':'bear'}">${s.Signal}</td><td class="py-2 text-center">${s.Consecutive_Days}d</td><td class="py-2 text-gray-300">${s.FII_DII_Flow}</td></tr>`).join("");
-      }
-      // Research Drawer
-      document.getElementById("drawerLinksList").innerHTML = DB.links.map(l => `<a href="${l.Direct_URL}" target="_blank" class="block p-3 rounded bg-[#1B1625] border border-purple-900 hover:border-amber-400"><div class="text-[10px] uppercase bull font-bold">${l.Category}</div><div class="text-sm font-bold gold">${l.Resource_Name} ↗</div><div class="text-xs text-gray-400">${l.Description}</div></a>`).join("");
-      runSim();
-    }
-
-    function renderCustomHistoryChart() {
-      const id = document.getElementById("indSelect").value || "US_CPI_INDEX";
-      const rows = DB.hist.filter(x => x.Indicator_ID === id).slice(-40);
-      if (rows.length) drawChart("historyChart", "line", rows.map(x => x.Date), [{ label: rows[0].Indicator_Name, data: rows.map(x => x.Actual_Value), borderColor: "#F4D25A", tension: 0.3 }]);
-    }
-
-    function renderCountry360() {
-      if (!DB.c360.length) return;
-      document.getElementById("countryBtns").innerHTML = DB.c360.map(c => `<button onclick="activeCountry='${c.Country}';renderCountry360()" class="px-3 py-1.5 rounded text-xs font-bold ${c.Country===activeCountry?'bg-amber-400 text-black':'bg-[#1B1625] text-gray-300 border border-purple-800'}">#${c.Rank} ${c.Country} (${c.Country_Score})</button>`).join("");
-      const cur = DB.c360.find(c => c.Country === activeCountry) || DB.c360[0];
-      const kpis = [
-        ["Global Rank", "#" + cur.Rank + " (" + cur.Country_Score + "/100)", "gold"],
-        ["GDP Growth", cur["GDP_Growth_YoY (%)"] + "%", "bull"],
-        ["CPI Inflation", cur["CPI_Inflation (%)"] + "%", "gold"],
-        ["Mfg PMI", cur.Mfg_PMI_Latest, cur.Mfg_PMI_Latest >= 50 ? "bull" : "bear"],
-        ["Policy Rate", cur["Policy_Interest_Rate (%)"] + "%", "text-white"],
-        ["10Y Yield", cur["Bond_Yield_10Y (%)"] + "%", "bear"],
-        ["Forex Reserves", "$" + cur.Forex_Reserves_USD_Bn + "B", "bull"],
-        ["Gold Reserves", cur.Central_Bank_Gold_Tonnes + "t", "gold"]
-      ];
-      document.getElementById("countryKpis").innerHTML = kpis.map(k => `<div class="card p-3"><div class="text-[11px] text-gray-400">${k[0]}</div><div class="text-lg font-extrabold ${k[2]} mt-1">${k[1]}</div></div>`).join("");
-      document.getElementById("countryBiasBanner").innerHTML = `<div class="text-xs text-gray-400 font-bold">${cur.Country} (${cur.Region}) • ${cur.Macro_Regime_Verdict}</div><div class="text-sm font-extrabold gold mt-1">🎯 ACTIONABLE BIAS: ${cur.Actionable_Trade_Bias}</div>`;
-
-      drawChart("countryRankChart", "bar", DB.c360.map(x => x.Country), [{ label: "Sovereign Strength Score", data: DB.c360.map(x => x.Country_Score), backgroundColor: "#4AC5BB" }]);
-      drawChart("goldResChart", "bar", DB.c360.map(x => x.Country), [{ label: "Gold Reserves (Tonnes)", data: DB.c360.map(x => x.Central_Bank_Gold_Tonnes), backgroundColor: "#F4D25A" }]);
-    }
-
-    function runSim() {
-      const y = +document.getElementById("sY").value, d = +document.getElementById("sD").value, c = +document.getElementById("sC").value, i = +document.getElementById("sI").value;
-      document.getElementById("lblY").innerText = (y>=0?"+":"") + y.toFixed(2) + "%";
-      document.getElementById("lblD").innerText = (d>=0?"+":"") + d.toFixed(1) + "%";
-      document.getElementById("lblC").innerText = (c>=0?"+$":"-$") + Math.abs(c);
-      document.getElementById("lblI").innerText = (i>=0?"+":"") + i.toFixed(2) + "%";
-      const g = (-y*2) - (d*0.5) + (c*0.04);
-      document.getElementById("simResults").innerHTML = `
-        <div class="bg-[#1B1625] p-4 rounded border-l-4 border-amber-400"><div class="text-xs text-gray-400">GOLD &amp; SILVER IMPACT</div><div class="text-sm font-bold gold mt-1">${g>0.25?'BULLISH Bullion (Buy Dips)':g<-0.25?'BEARISH Bullion (Yield/USD Cap)':'NEUTRAL / Rangebound'}</div></div>
-        <div class="bg-[#1B1625] p-4 rounded border-l-4 border-teal-400"><div class="text-xs text-gray-400">ENERGY &amp; INFLATION IMPACT</div><div class="text-sm font-bold bull mt-1">${c>5||i>0.1?'HIGH Inflation Pressure (+'+(c*0.03+i).toFixed(2)+'% CPI)':'COOLING Inflation • Margins Expand'}</div></div>
-        <div class="bg-[#1B1625] p-4 rounded border-l-4 border-pink-500"><div class="text-xs text-gray-400">NIFTY 50 &amp; INR STRATEGY</div><div class="text-sm font-bold bear mt-1">${c>8?'LONG: ONGC/Oil India | SHORT: Aviation/Paints':y<-0.2?'BULLISH Nifty Banks, IT &amp; Auto':'Stock-Specific Sector Rotation'}</div></div>`;
-    }
-
-    function resetSliders() { ["sY","sD","sC","sI"].forEach(id => document.getElementById(id).value = 0); runSim(); }
-
-    function drawChart(id, type, labels, datasets, horizontal=false) {
-      if (charts[id]) charts[id].destroy();
-      charts[id] = new Chart(document.getElementById(id), {
-        type, data: { labels, datasets },
-        options: {
-          indexAxis: horizontal ? "y" : "x", responsive: true, maintainAspectRatio: false,
-          plugins: { legend: { labels: { color: "#E2E8F0", font: { size: 11 } } } },
-          scales: { x: { ticks: { color: "#94A3B8", maxTicksLimit: 8 }, grid: { color: "rgba(255,255,255,0.05)" } }, y: { ticks: { color: "#94A3B8" }, grid: { color: "rgba(255,255,255,0.08)" } } }
-        }
-      });
-    }
-
-    loadAllData();
-  </script>
-</body>
-</html>
