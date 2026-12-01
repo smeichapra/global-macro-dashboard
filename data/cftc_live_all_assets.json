@@ -1,0 +1,145 @@
+[
+  {
+    "Report_Date": "2026-11-24T08:00:00.000Z",
+    "Asset_Group": "FUTURES",
+    "Contract_Name": "NASDAQ MINI - CHICAGO MERCANTILE EXCHANGE",
+    "Open_Interest": 316859,
+    "NonComm_Long": 81220,
+    "NonComm_Short": 66791,
+    "Net_Speculative": 14429,
+    "Weekly_Net_Chg": 10124,
+    "CFTC_Bias": "BULLISH (+)"
+  },
+  {
+    "Report_Date": "2026-11-24T08:00:00.000Z",
+    "Asset_Group": "FINANCIAL INSTRUMENTS",
+    "Contract_Name": "ETHER CASH SETTLED - CHICAGO MERCANTILE EXCHANGE",
+    "Open_Interest": 24721,
+    "NonComm_Long": 17292,
+    "NonComm_Short": 16831,
+    "Net_Speculative": 461,
+    "Weekly_Net_Chg": -617,
+    "CFTC_Bias": "NEUTRAL"
+  },
+  {
+    "Report_Date": "2026-11-24T08:00:00.000Z",
+    "Asset_Group": "FUTURES",
+    "Contract_Name": "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE",
+    "Open_Interest": 2177354,
+    "NonComm_Long": 290984,
+    "NonComm_Short": 343230,
+    "Net_Speculative": -52246,
+    "Weekly_Net_Chg": 41720,
+    "CFTC_Bias": "BULLISH (+)"
+  },
+  {
+    "Report_Date": "2026-11-24T08:00:00.000Z",
+    "Asset_Group": "FINANCIAL INSTRUMENTS",
+    "Contract_Name": "BITCOIN - CHICAGO MERCANTILE EXCHANGE",
+    "Open_Interest": 16679,
+    "NonComm_Long": 12838,
+    "NonComm_Short": 10319,
+    "Net_Speculative": 2519,
+    "Weekly_Net_Chg": 991,
+    "CFTC_Bias": "NEUTRAL"
+  },
+  {
+    "Report_Date": "2026-11-24T08:00:00.000Z",
+    "Asset_Group": "FINANCIAL INSTRUMENTS",
+    "Contract_Name": "EURO FX - CHICAGO MERCANTILE EXCHANGE",
+    "Open_Interest": 926089,
+    "NonComm_Long": 233159,
+    "NonComm_Short": 356063,
+    "Net_Speculative": -122904,
+    "Weekly_Net_Chg": 19806,
+    "CFTC_Bias": "BULLISH (+)"
+  },
+  {
+    "Report_Date": "2026-11-24T08:00:00.000Z",
+    "Asset_Group": "FINANCIAL INSTRUMENTS",
+    "Contract_Name": "USD INDEX - ICE FUTURES U.S.",
+    "Open_Interest": 53875,
+    "NonComm_Long": 35336,
+    "NonComm_Short": 22185,
+    "Net_Speculative": 13151,
+    "Weekly_Net_Chg": -194,
+    "CFTC_Bias": "NEUTRAL"
+  },
+  {
+    "Report_Date": "2026-11-24T08:00:00.000Z",
+    "Asset_Group": "FINANCIAL INSTRUMENTS",
+    "Contract_Name": "JAPANESE YEN - CHICAGO MERCANTILE EXCHANGE",
+    "Open_Interest": 477275,
+    "NonComm_Long": 272624,
+    "NonComm_Short": 132906,
+    "Net_Speculative": 139718,
+    "Weekly_Net_Chg": 23401,
+    "CFTC_Bias": "BULLISH (+)"
+  },
+  {
+    "Report_Date": "2026-11-24T08:00:00.000Z",
+    "Asset_Group": "FINANCIAL INSTRUMENTS",
+    "Contract_Name": "BRITISH POUND - CHICAGO MERCANTILE EXCHANGE",
+    "Open_Interest": 258288,
+    "NonComm_Long": 66393,
+    "NonComm_Short": 103006,
+    "Net_Speculative": -36613,
+    "Weekly_Net_Chg": -4309,
+    "CFTC_Bias": "BEARISH (-)"
+  },
+  {
+    "Report_Date": "2026-11-24T08:00:00.000Z",
+    "Asset_Group": "NATURAL RESOURCES",
+    "Contract_Name": "GOLD - COMMODITY EXCHANGE INC.",
+    "Open_Interest": 373563,
+    "NonComm_Long": 202707,
+    "NonComm_Short": 45358,
+    "Net_Speculative": 157349,
+    "Weekly_Net_Chg": -8783,
+    "CFTC_Bias": "BEARISH (-)"
+  },
+  {
+    "Report_Date": "2026-11-24T08:00:00.000Z",
+    "Asset_Group": "NATURAL RESOURCES",
+    "Contract_Name": "WTI-PHYSICAL - NEW YORK MERCANTILE EXCHANGE",
+    "Open_Interest": 1823549,
+    "NonComm_Long": 294850,
+    "NonComm_Short": 242415,
+    "Net_Speculative": 52435,
+    "Weekly_Net_Chg": -10701,
+    "CFTC_Bias": "BEARISH (-)"
+  },
+  {
+    "Report_Date": "2026-11-24T08:00:00.000Z",
+    "Asset_Group": "NATURAL RESOURCES",
+    "Contract_Name": "SILVER - COMMODITY EXCHANGE INC.",
+    "Open_Interest": 116578,
+    "NonComm_Long": 35059,
+    "NonComm_Short": 19220,
+    "Net_Speculative": 15839,
+    "Weekly_Net_Chg": -2452,
+    "CFTC_Bias": "BEARISH (-)"
+  },
+  {
+    "Report_Date": "2026-11-24T08:00:00.000Z",
+    "Asset_Group": "NATURAL RESOURCES",
+    "Contract_Name": "COPPER- #1 - COMMODITY EXCHANGE INC.",
+    "Open_Interest": 293181,
+    "NonComm_Long": 66808,
+    "NonComm_Short": 57201,
+    "Net_Speculative": 9607,
+    "Weekly_Net_Chg": -8170,
+    "CFTC_Bias": "BEARISH (-)"
+  },
+  {
+    "Report_Date": "2026-11-24T08:00:00.000Z",
+    "Asset_Group": "FINANCIAL INSTRUMENTS",
+    "Contract_Name": "UST 10Y NOTE - CHICAGO BOARD OF TRADE",
+    "Open_Interest": 6595402,
+    "NonComm_Long": 672081,
+    "NonComm_Short": 1768663,
+    "Net_Speculative": -1096582,
+    "Weekly_Net_Chg": -47683,
+    "CFTC_Bias": "BEARISH (-)"
+  }
+]
