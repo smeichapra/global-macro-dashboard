@@ -97,3 +97,244 @@
     <button class="tab-btn" onclick="openPage('p5', this)">5. Scenario Lab</button>
     <button class="tab-btn" onclick="openPage('p6', this)">6. Nifty Radar Pro</button>
   </nav>
+  <main>
+    <div id="p1" class="page active">
+      <div id="kpiGrid" class="grid-5"></div>
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-title"><span class="gold">1. YDG Policy Core: US 10Y Yield vs Fed Rate (%)</span><span class="muted">2022–2026</span></div>
+          <svg id="ydgSvg" class="chart-svg" viewBox="0 0 600 200"></svg>
+        </div>
+        <div class="card">
+          <div class="card-title"><span class="bull">Live Cross-Market &amp; Crypto Signals</span></div>
+          <div style="overflow-x:auto;"><table><thead><tr><th>Asset</th><th class="num">Price</th><th class="num">Chg %</th><th class="num">Signal</th></tr></thead><tbody id="liveBody"></tbody></table></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title"><span class="gold">Upcoming FOMC &amp; High-Impact Economic Calendar</span></div>
+        <div style="overflow-x:auto;"><table><thead><tr><th>Date</th><th>Time (IST)</th><th>Event</th><th>Impact</th><th>Assets Affected</th><th>Trading Playbook</th></tr></thead><tbody id="calBody"></tbody></table></div>
+      </div>
+    </div>
+
+    <div id="p2" class="page">
+      <div class="card">
+        <div class="card-title"><span class="gold">🚀 Lead-Lag Intelligence Engine (Leading Indicator → Lagging Asset)</span></div>
+        <div style="overflow-x:auto;"><table><thead><tr><th>Leading Indicator</th><th>Lagging Asset</th><th>Lag</th><th>Corr</th><th>Current Signal</th><th>Predicted Next Move</th></tr></thead><tbody id="llBody"></tbody></table></div>
+      </div>
+      <div class="grid-equal">
+        <div class="card">
+          <div class="card-title"><span class="bull">Historical Explorer (2022–2026)</span><select id="indSel" onchange="drawHistChart()"></select></div>
+          <svg id="histSvg" class="chart-svg" viewBox="0 0 500 200"></svg>
+        </div>
+        <div class="card">
+          <div class="card-title"><span class="gold">Cross-Asset Correlation &amp; India Impact</span></div>
+          <div style="overflow-x:auto;"><table><thead><tr><th>Pair</th><th>Corr</th><th>Relationship</th><th>Indian Market Impact</th></tr></thead><tbody id="corrBody"></tbody></table></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="p3" class="page">
+      <div class="card" style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px;">
+        <div><div class="gold" style="font-weight:800; font-size:15px;">SOVEREIGN COUNTRY 360° &amp; RANKING ENGINE</div><div class="muted" style="font-size:12px;">Click any country for GDP, CPI, PMI, Rates, Forex &amp; Gold Reserves</div></div>
+        <div id="cBtns" style="display:flex; flex-wrap:wrap; gap:8px;"></div>
+      </div>
+      <div id="cKpis" class="grid-8"></div>
+      <div id="cBias" class="card" style="border-left:4px solid #4AC5BB;"></div>
+      <div class="grid-equal">
+        <div class="card"><div class="card-title"><span class="gold">Global Country Strength Score (0–100)</span></div><div id="rankBars"></div></div>
+        <div class="card"><div class="card-title"><span class="bull">Central Bank Gold Reserves (Tonnes)</span></div><div id="goldBars"></div></div>
+      </div>
+    </div>
+    <div id="p4" class="page">
+      <div class="card"><div class="card-title"><span class="gold">🎯 Multi-Factor Asset Conviction Scorecard (Out of 10)</span></div><div id="convGrid" class="grid-5" style="margin-bottom:0;"></div></div>
+      <div class="card">
+        <div class="card-title"><span class="bull">🏦 Direct CFTC Commitments of Traders (COT) — Smart Money Positioning</span></div>
+        <div style="overflow-x:auto;"><table><thead><tr><th>Contract</th><th>Date</th><th class="num">Open Int</th><th class="num">Long</th><th class="num">Short</th><th class="num">Net Spec</th><th class="num">Wk Chg</th><th class="num">Bias</th></tr></thead><tbody id="cftcBody"></tbody></table></div>
+      </div>
+    </div>
+
+    <div id="p5" class="page">
+      <div class="card">
+        <div class="card-title"><span class="gold">⚡ Interactive YDG, DXY, Crude &amp; CPI Shock Simulator</span><button class="btn" onclick="resetSliders()">Reset</button></div>
+        <div class="grid-4" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px;">
+          <div style="background:#1B1625; padding:12px; border-radius:8px;"><div style="display:flex; justify-content:space-between; font-size:12px; font-weight:700;"><span>US 10Y Yield Shock</span><span id="lY" class="gold">+0.00%</span></div><input type="range" id="sY" min="-1" max="1" step="0.05" value="0" oninput="runSim()" /></div>
+          <div style="background:#1B1625; padding:12px; border-radius:8px;"><div style="display:flex; justify-content:space-between; font-size:12px; font-weight:700;"><span>DXY Dollar Shock</span><span id="lD" class="bull">+0.0%</span></div><input type="range" id="sD" min="-5" max="5" step="0.5" value="0" oninput="runSim()" /></div>
+          <div style="background:#1B1625; padding:12px; border-radius:8px;"><div style="display:flex; justify-content:space-between; font-size:12px; font-weight:700;"><span>WTI Crude ($/bbl)</span><span id="lC" class="gold">$0</span></div><input type="range" id="sC" min="-20" max="25" step="1" value="0" oninput="runSim()" /></div>
+          <div style="background:#1B1625; padding:12px; border-radius:8px;"><div style="display:flex; justify-content:space-between; font-size:12px; font-weight:700;"><span>US CPI Surprise</span><span id="lI" class="bear">+0.00%</span></div><input type="range" id="sI" min="-0.5" max="0.5" step="0.05" value="0" oninput="runSim()" /></div>
+        </div>
+        <div id="simOut" class="grid-3"></div>
+      </div>
+    </div>
+
+    <div id="p6" class="page">
+      <div class="grid-equal">
+        <div class="card"><div class="card-title"><span class="gold">Institutional Sector Money Flow (Consecutive Days)</span></div><div id="flowBars"></div></div>
+        <div class="card">
+          <div class="card-title"><span class="bull">NSE Sector Delivery % &amp; Institutional Action</span></div>
+          <div style="overflow-x:auto;"><table><thead><tr><th>Sector</th><th class="num">Delivery %</th><th>Signal</th><th>Days</th><th>FII / DII Flow</th></tr></thead><tbody id="niftyBody"></tbody></table></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="drawer" class="drawer">
+    <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #453A54; padding-bottom:10px; margin-bottom:14px;">
+      <span class="gold" style="font-weight:800; font-size:14px;">🔗 OFFICIAL RESEARCH HUB</span>
+      <button class="btn" onclick="toggleDrawer()">✕ Close</button>
+    </div>
+    <div id="linksList"></div>
+  </div>
+  <script>
+    let DB = { live: [], hist: [], cal: [], c360: [], cftc: [], ll: [], flow: [], conv: [], corr: [], ai: [], links: [] };
+    let selCountry = "India";
+
+    function openPage(id, btn) {
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    }
+
+    function toggleDrawer() { document.getElementById('drawer').classList.toggle('open'); }
+
+    async function initTerminal() {
+      const getJ = async (f) => {
+        try { const r = await fetch('./data/' + f + '?v=' + Date.now()); return r.ok ? await r.json() : []; }
+        catch(e) { return []; }
+      };
+      const [live, hist, cal, c360, cftc, ll, flow, conv, corr, ai, links] = await Promise.all([
+        getJ('live_markets.json'), getJ('macro_history.json'), getJ('economic_calendar.json'),
+        getJ('country_360.json'), getJ('cftc_live_all_assets.json'), getJ('lead_lag_engine.json'),
+        getJ('nifty_sector_flow.json'), getJ('asset_conviction.json'), getJ('correlation_matrix.json'),
+        getJ('ai_market_verdict.json'), getJ('official_links.json')
+      ]);
+      DB = { live, hist, cal, c360, cftc, ll, flow, conv, corr, ai, links };
+      document.getElementById('syncStatus').innerText = 'Live Cloud Synced: ' + new Date().toLocaleTimeString() + ' IST • Auto-Updated';
+      renderTerminal();
+    }
+
+    function renderTerminal() {
+      if (DB.ai.length) {
+        const v = DB.ai[0];
+        document.getElementById('aiRegime').innerText = v.Market_Regime + ' (' + v.Risk_Mode + ')';
+        document.getElementById('aiBias').innerText = v.Gold_Bias + '  |  ' + v.USD_Bias;
+        document.getElementById('aiSummary').innerText = v.Summary;
+      }
+      if (DB.live.length) {
+        document.getElementById('topTicker').innerHTML = DB.live.map(x => {
+          const up = Number(x.Change_Pct) >= 0;
+          return `<span>${x.Asset_Code}: <b>${Number(x.Last_Price).toLocaleString()}</b> <span class="${up?'bull':'bear'}">(${up?'+':''}${Number(x.Change_Pct).toFixed(2)}%)</span></span>`;
+        }).join('<span class="muted">|</span>');
+
+        const codes = ['GOLD', 'GSR', 'DXY_ETF', 'CRUDE', 'USDINR'];
+        document.getElementById('kpiGrid').innerHTML = DB.live.filter(x => codes.includes(x.Asset_Code)).map(c => {
+          const up = Number(c.Change_Pct) >= 0;
+          return `<div class="card" style="margin-bottom:0;"><div class="muted" style="font-size:11px; font-weight:700;">${c.Asset_Name}</div><div class="kpi-val">${Number(c.Last_Price).toLocaleString()}</div><div style="display:flex; justify-content:space-between; font-size:11px;"><span class="${up?'bull':'bear'}" style="font-weight:800;">${up?'▲ +':'▼ '}${Number(c.Change_Pct).toFixed(2)}%</span><span>${c.Trading_Signal}</span></div></div>`;
+        }).join('');
+
+        document.getElementById('liveBody').innerHTML = DB.live.map(r => {
+          const up = Number(r.Change_Pct) >= 0;
+          return `<tr><td style="font-weight:700;">${r.Asset_Name}</td><td class="num gold" style="font-weight:800;">${Number(r.Last_Price).toLocaleString()}</td><td class="num ${up?'bull':'bear'}" style="font-weight:700;">${up?'+':''}${Number(r.Change_Pct).toFixed(2)}%</td><td class="num"><span class="pill ${up?'pill-bull':'pill-bear'}">${r.Trading_Signal}</span></td></tr>`;
+        }).join('');
+      }
+      if (DB.cal.length) {
+        const nxt = DB.cal[0];
+        document.getElementById('nextEventBadge').innerText = (nxt.KPI_Display_Badge || '📅 ' + nxt.Event_Date) + ' • ' + nxt.Event_Name;
+        document.getElementById('calBody').innerHTML = DB.cal.slice(0, 12).map(e => `<tr><td>${String(e.Short_Date).slice(0,10)}</td><td>${String(e.Time_IST).slice(0,5)}</td><td style="font-weight:700;">${e.Event_Name}</td><td><span class="pill ${e.Expected_Impact==='High'?'pill-bear':'pill-gold'}">${e.Expected_Impact}</span></td><td class="muted">${e.Asset_Affected||'-'}</td><td class="bull">${e.Trading_Bias||'-'}</td></tr>`).join('');
+      }
+      if (DB.hist.length) {
+        const y10 = DB.hist.filter(x => x.Indicator_ID === 'US_10Y_YIELD').slice(-45).map(x => Number(x.Actual_Value));
+        const fed = DB.hist.filter(x => x.Indicator_ID === 'US_FED_RATE').slice(-45).map(x => Number(x.Actual_Value));
+        renderSvgLine('ydgSvg', [ { vals: y10, color: '#F4D25A', label: '10Y Yield' }, { vals: fed, color: '#4AC5BB', label: 'Fed Rate' } ]);
+        const uniq = [...new Map(DB.hist.map(i => [i.Indicator_ID, i])).values()];
+        const sel = document.getElementById('indSel');
+        if (!sel.options.length) sel.innerHTML = uniq.map(u => `<option value="${u.Indicator_ID}">${u.Indicator_Name}</option>`).join('');
+        drawHistChart();
+      }
+      document.getElementById('llBody').innerHTML = DB.ll.map(l => `<tr><td class="gold" style="font-weight:700;">${l.Leading_Indicator}</td><td style="font-weight:700;">${l.Lagging_Asset}</td><td>${l.Typical_Lag}</td><td class="bull" style="font-weight:700;">${l.Correlation}</td><td>${l.Current_Signal}</td><td class="bull" style="font-weight:800;">${l.Predicted_Next_Move}</td></tr>`).join('');
+      document.getElementById('corrBody').innerHTML = DB.corr.map(c => `<tr><td style="font-weight:700;">${c.Asset_1} vs ${c.Asset_2}</td><td class="${c.Correlation>=0?'bull':'bear'}" style="font-weight:800;">${c.Correlation}</td><td>${c.Relationship}</td><td class="muted">${c.Indian_Market_Impact}</td></tr>`).join('');
+
+      renderCountry();
+      document.getElementById('convGrid').innerHTML = DB.conv.map(c => `<div style="background:#1B1625; padding:12px; border-radius:8px; border:1px solid #453A54;"><div class="muted" style="font-size:11px;">${c.Asset}</div><div class="kpi-val" style="font-size:22px;">${c.Total_Score}/10</div><span class="pill ${c.Signal==='Bullish'?'pill-bull':c.Signal==='Bearish'?'pill-bear':'pill-gold'}">${c.Signal}</span></div>`).join('');
+      document.getElementById('cftcBody').innerHTML = DB.cftc.map(r => `<tr><td style="font-weight:700;">${r.Contract_Name}</td><td class="muted">${r.Report_Date}</td><td class="num">${Number(r.Open_Interest).toLocaleString()}</td><td class="num">${Number(r.NonComm_Long).toLocaleString()}</td><td class="num">${Number(r.NonComm_Short).toLocaleString()}</td><td class="num ${r.Net_Speculative>=0?'bull':'bear'}" style="font-weight:700;">${Number(r.Net_Speculative).toLocaleString()}</td><td class="num ${r.Weekly_Net_Chg>=0?'bull':'bear'}" style="font-weight:700;">${Number(r.Weekly_Net_Chg).toLocaleString()}</td><td class="num"><span class="pill ${String(r.CFTC_Bias).includes('BULL')?'pill-bull':String(r.CFTC_Bias).includes('BEAR')?'pill-bear':'pill-gold'}">${r.CFTC_Bias}</span></td></tr>`).join('');
+
+      if (DB.flow.length) {
+        document.getElementById('flowBars').innerHTML = DB.flow.map(s => {
+          const isBuy = s.Daily_Trend === 'Buying';
+          const w = Math.min(100, Math.abs(Number(s.Consecutive_Days)) * 18);
+          return `<div style="margin-bottom:10px;"><div style="display:flex; justify-content:space-between; font-size:12px; font-weight:700;"><span>${s.Sector}</span><span class="${isBuy?'bull':'bear'}">${s.Signal} (${s.Consecutive_Days}d)</span></div><div class="bar-bg"><div class="bar-fill" style="width:${w}%; background:${isBuy?'#4AC5BB':'#E044A7'};"></div></div></div>`;
+        }).join('');
+        document.getElementById('niftyBody').innerHTML = DB.flow.map(s => `<tr><td style="font-weight:700;">${s.Sector}</td><td class="num gold" style="font-weight:700;">${s.Delivery_Percent}%</td><td><span class="pill ${s.Daily_Trend==='Buying'?'pill-bull':'pill-bear'}">${s.Signal}</span></td><td>${s.Consecutive_Days}d</td><td class="muted">${s.FII_DII_Flow}</td></tr>`).join('');
+      }
+
+      document.getElementById('linksList').innerHTML = DB.links.map(l => `<a href="${l.Direct_URL}" target="_blank" class="link-box"><div class="bull" style="font-size:10px; font-weight:800; text-transform:uppercase;">${l.Category}</div><div class="gold" style="font-size:13px; font-weight:800; margin:2px 0;">${l.Resource_Name} ↗</div><div class="muted" style="font-size:11px;">${l.Description}</div></a>`).join('');
+      runSim();
+    }
+
+    function drawHistChart() {
+      const id = document.getElementById('indSel').value || 'US_CPI_INDEX';
+      const rows = DB.hist.filter(x => x.Indicator_ID === id).slice(-45);
+      if (rows.length) renderSvgLine('histSvg', [{ vals: rows.map(r => Number(r.Actual_Value)), color: '#F4D25A', label: rows[0].Indicator_Name }]);
+    }
+
+    function renderSvgLine(svgId, seriesList) {
+      const svg = document.getElementById(svgId);
+      if (!svg || !seriesList[0].vals.length) return;
+      const W = 560, H = 180, pad = 20;
+      let html = '';
+      seriesList.forEach((s, idx) => {
+        const min = Math.min(...s.vals), max = Math.max(...s.vals), rng = (max - min) || 1;
+        const pts = s.vals.map((v, i) => {
+          const x = pad + (i / (s.vals.length - 1 || 1)) * (W - pad * 2);
+          const y = H - pad - ((v - min) / rng) * (H - pad * 2);
+          return `${x.toFixed(1)},${y.toFixed(1)}`;
+        }).join(' ');
+        html += `<polyline fill="none" stroke="${s.color}" stroke-width="2.5" points="${pts}" />`;
+        html += `<text x="${pad + idx*150}" y="14" fill="${s.color}" font-size="11" font-weight="bold">● ${s.label}: ${s.vals[s.vals.length-1]}</text>`;
+      });
+      svg.innerHTML = html;
+    }
+
+    function renderCountry() {
+      if (!DB.c360.length) return;
+      document.getElementById('cBtns').innerHTML = DB.c360.map(c => `<button class="btn" style="${c.Country===selCountry?'background:#F4D25A; color:#000; border-color:#F4D25A;':''}" onclick="selCountry='${c.Country}';renderCountry()">#${c.Rank} ${c.Country} (${c.Country_Score})</button>`).join('');
+      const cur = DB.c360.find(c => c.Country === selCountry) || DB.c360[0];
+      const items = [
+        ['Rank & Score', '#' + cur.Rank + ' (' + cur.Country_Score + '/100)', 'gold'],
+        ['GDP Growth', cur['GDP_Growth_YoY (%)'] + '%', 'bull'],
+        ['CPI Inflation', cur['CPI_Inflation (%)'] + '%', 'gold'],
+        ['Mfg PMI', cur.Mfg_PMI_Latest, Number(cur.Mfg_PMI_Latest) >= 50 ? 'bull' : 'bear'],
+        ['Policy Rate', cur['Policy_Interest_Rate (%)'] + '%', ''],
+        ['10Y Yield', cur['Bond_Yield_10Y (%)'] + '%', 'bear'],
+        ['Forex Reserves', '$' + cur.Forex_Reserves_USD_Bn + 'B', 'bull'],
+        ['Gold Reserves', cur.Central_Bank_Gold_Tonnes + 't', 'gold']
+      ];
+      document.getElementById('cKpis').innerHTML = items.map(k => `<div class="card" style="margin-bottom:0; padding:12px;"><div class="muted" style="font-size:11px;">${k[0]}</div><div class="${k[2]}" style="font-size:18px; font-weight:800; margin-top:4px;">${k[1]}</div></div>`).join('');
+      document.getElementById('cBias').innerHTML = `<div class="muted" style="font-size:12px; font-weight:700;">${cur.Country} (${cur.Region}) • ${cur.Macro_Regime_Verdict}</div><div class="gold" style="font-size:14px; font-weight:800; margin-top:4px;">🎯 ACTIONABLE BIAS: ${cur.Actionable_Trade_Bias}</div>`;
+
+      document.getElementById('rankBars').innerHTML = DB.c360.map(c => `<div style="margin-bottom:10px;"><div style="display:flex; justify-content:space-between; font-size:12px; font-weight:700;"><span>#${c.Rank} ${c.Country}</span><span class="bull">${c.Country_Score}/100</span></div><div class="bar-bg"><div class="bar-fill" style="width:${c.Country_Score}%; background:#4AC5BB;"></div></div></div>`).join('');
+      document.getElementById('goldBars').innerHTML = DB.c360.map(c => {
+        const w = Math.min(100, (Number(c.Central_Bank_Gold_Tonnes) / 11000) * 100);
+        return `<div style="margin-bottom:10px;"><div style="display:flex; justify-content:space-between; font-size:12px; font-weight:700;"><span>${c.Country}</span><span class="gold">${Number(c.Central_Bank_Gold_Tonnes).toLocaleString()} Tonnes</span></div><div class="bar-bg"><div class="bar-fill" style="width:${w}%; background:#F4D25A;"></div></div></div>`;
+      }).join('');
+    }
+
+    function runSim() {
+      const y = +document.getElementById('sY').value, d = +document.getElementById('sD').value, c = +document.getElementById('sC').value, i = +document.getElementById('sI').value;
+      document.getElementById('lY').innerText = (y>=0?'+':'') + y.toFixed(2) + '%';
+      document.getElementById('lD').innerText = (d>=0?'+':'') + d.toFixed(1) + '%';
+      document.getElementById('lC').innerText = (c>=0?'+$':'-$') + Math.abs(c);
+      document.getElementById('lI').innerText = (i>=0?'+':'') + i.toFixed(2) + '%';
+      const g = (-y*2) - (d*0.5) + (c*0.04);
+      document.getElementById('simOut').innerHTML = `
+        <div style="background:#1B1625; padding:14px; border-radius:8px; border-left:4px solid #F4D25A;"><div class="muted" style="font-size:11px;">GOLD &amp; SILVER IMPACT</div><div class="gold" style="font-weight:800; margin-top:4px;">${g>0.25?'BULLISH Bullion (Buy Dips)':g<-0.25?'BEARISH Bullion (Yield/USD Cap)':'NEUTRAL / Rangebound'}</div></div>
+        <div style="background:#1B1625; padding:14px; border-radius:8px; border-left:4px solid #4AC5BB;"><div class="muted" style="font-size:11px;">ENERGY &amp; INFLATION IMPACT</div><div class="bull" style="font-weight:800; margin-top:4px;">${c>5||i>0.1?'HIGH Inflation (+'+(c*0.03+i).toFixed(2)+'% CPI)':'COOLING Inflation • Margins Expand'}</div></div>
+        <div style="background:#1B1625; padding:14px; border-radius:8px; border-left:4px solid #E044A7;"><div class="muted" style="font-size:11px;">NIFTY 50 &amp; INR STRATEGY</div><div class="bear" style="font-weight:800; margin-top:4px;">${c>8?'LONG: ONGC/Oil India | SHORT: Aviation/Paints':y<-0.2?'BULLISH Nifty Banks, IT &amp; Auto':'Stock-Specific Sector Rotation'}</div></div>`;
+    }
+
+    function resetSliders() { ['sY','sD','sC','sI'].forEach(id => document.getElementById(id).value = 0); runSim(); }
+
+    initTerminal();
+  </script>
+</body>
+</html>
