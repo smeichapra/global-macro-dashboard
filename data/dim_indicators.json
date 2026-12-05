@@ -1,0 +1,218 @@
+[
+  {
+    "Indicator_ID": "US_DURABLE",
+    "FRED_Code": "DGORDER",
+    "Hierarchy_Stage": "1. Early Signals",
+    "Economic_Side": "Factory Side",
+    "Indicator_Name": "Durable Goods Orders",
+    "Country": "USA",
+    "Unit": "Millions $"
+  },
+  {
+    "Indicator_ID": "US_HOUSING",
+    "FRED_Code": "HOUST",
+    "Hierarchy_Stage": "1. Early Signals",
+    "Economic_Side": "Consumer Side",
+    "Indicator_Name": "Housing Starts",
+    "Country": "USA",
+    "Unit": "Thousands"
+  },
+  {
+    "Indicator_ID": "US_PERMITS",
+    "FRED_Code": "PERMIT",
+    "Hierarchy_Stage": "1. Early Signals",
+    "Economic_Side": "Consumer Side",
+    "Indicator_Name": "Building Permits",
+    "Country": "USA",
+    "Unit": "Thousands"
+  },
+  {
+    "Indicator_ID": "US_NEW_HOMES",
+    "FRED_Code": "HSN1F",
+    "Hierarchy_Stage": "1. Early Signals",
+    "Economic_Side": "Consumer Side",
+    "Indicator_Name": "New Home Sales",
+    "Country": "USA",
+    "Unit": "Thousands"
+  },
+  {
+    "Indicator_ID": "US_EX_HOMES",
+    "FRED_Code": "EXHOSLUSM495S",
+    "Hierarchy_Stage": "1. Early Signals",
+    "Economic_Side": "Consumer Side",
+    "Indicator_Name": "Existing Home Sales",
+    "Country": "USA",
+    "Unit": "Units"
+  },
+  {
+    "Indicator_ID": "US_CLAIMS",
+    "FRED_Code": "ICSA",
+    "Hierarchy_Stage": "1. Early Signals",
+    "Economic_Side": "Labor Side",
+    "Indicator_Name": "Initial Jobless Claims",
+    "Country": "USA",
+    "Unit": "Claims"
+  },
+  {
+    "Indicator_ID": "US_GDP_QOQ",
+    "FRED_Code": "A191RL1Q225SBEA",
+    "Hierarchy_Stage": "2. Confirm Core Economy",
+    "Economic_Side": "Core Economy",
+    "Indicator_Name": "US Real GDP Growth (QoQ)",
+    "Country": "USA",
+    "Unit": "%"
+  },
+  {
+    "Indicator_ID": "US_NFP",
+    "FRED_Code": "PAYEMS",
+    "Hierarchy_Stage": "2. Confirm Core Economy",
+    "Economic_Side": "Labor Side",
+    "Indicator_Name": "Non-Farm Payrolls (NFP)",
+    "Country": "USA",
+    "Unit": "Thousands"
+  },
+  {
+    "Indicator_ID": "US_JOLTS",
+    "FRED_Code": "JTSJOL",
+    "Hierarchy_Stage": "2. Confirm Core Economy",
+    "Economic_Side": "Labor Side",
+    "Indicator_Name": "JOLTS Job Openings",
+    "Country": "USA",
+    "Unit": "Thousands"
+  },
+  {
+    "Indicator_ID": "US_UNEMP",
+    "FRED_Code": "UNRATE",
+    "Hierarchy_Stage": "2. Confirm Core Economy",
+    "Economic_Side": "Labor Side",
+    "Indicator_Name": "Unemployment Rate",
+    "Country": "USA",
+    "Unit": "%"
+  },
+  {
+    "Indicator_ID": "US_RETAIL",
+    "FRED_Code": "RSAFS",
+    "Hierarchy_Stage": "2. Confirm Core Economy",
+    "Economic_Side": "Consumer Side",
+    "Indicator_Name": "Advance Retail Sales",
+    "Country": "USA",
+    "Unit": "Millions $"
+  },
+  {
+    "Indicator_ID": "US_INDPROD",
+    "FRED_Code": "INDPRO",
+    "Hierarchy_Stage": "2. Confirm Core Economy",
+    "Economic_Side": "Factory Side",
+    "Indicator_Name": "Industrial Production Index",
+    "Country": "USA",
+    "Unit": "Index"
+  },
+  {
+    "Indicator_ID": "US_SENTIMENT",
+    "FRED_Code": "UMCSENT",
+    "Hierarchy_Stage": "2. Confirm Core Economy",
+    "Economic_Side": "Consumer Side",
+    "Indicator_Name": "Michigan Consumer Sentiment",
+    "Country": "USA",
+    "Unit": "Index"
+  },
+  {
+    "Indicator_ID": "US_CPI_INDEX",
+    "FRED_Code": "CPIAUCSL",
+    "Hierarchy_Stage": "3. Check Inflation",
+    "Economic_Side": "Inflation",
+    "Indicator_Name": "US Consumer Price Index (CPI)",
+    "Country": "USA",
+    "Unit": "Index"
+  },
+  {
+    "Indicator_ID": "US_CORE_CPI",
+    "FRED_Code": "CPILFESL",
+    "Hierarchy_Stage": "3. Check Inflation",
+    "Economic_Side": "Inflation",
+    "Indicator_Name": "US Core CPI Index",
+    "Country": "USA",
+    "Unit": "Index"
+  },
+  {
+    "Indicator_ID": "US_PPI_INDEX",
+    "FRED_Code": "PPIACO",
+    "Hierarchy_Stage": "3. Check Inflation",
+    "Economic_Side": "Factory Side",
+    "Indicator_Name": "US Producer Price Index (PPI)",
+    "Country": "USA",
+    "Unit": "Index"
+  },
+  {
+    "Indicator_ID": "US_CORE_PCE",
+    "FRED_Code": "PCEPILFE",
+    "Hierarchy_Stage": "3. Check Inflation",
+    "Economic_Side": "Inflation",
+    "Indicator_Name": "Core PCE Price Index",
+    "Country": "USA",
+    "Unit": "Index"
+  },
+  {
+    "Indicator_ID": "US_M2_SUPPLY",
+    "FRED_Code": "M2SL",
+    "Hierarchy_Stage": "3. Check Inflation",
+    "Economic_Side": "Policy Side",
+    "Indicator_Name": "M2 Money Supply",
+    "Country": "USA",
+    "Unit": "Billions $"
+  },
+  {
+    "Indicator_ID": "US_TRADE_BAL",
+    "FRED_Code": "BOPGSTB",
+    "Hierarchy_Stage": "4. Look at Trade & Deficit",
+    "Economic_Side": "International Side",
+    "Indicator_Name": "US Balance of Trade",
+    "Country": "USA",
+    "Unit": "Millions $"
+  },
+  {
+    "Indicator_ID": "US_FISCAL_DEF",
+    "FRED_Code": "MTSDS133FMS",
+    "Hierarchy_Stage": "4. Look at Trade & Deficit",
+    "Economic_Side": "Government Side",
+    "Indicator_Name": "Federal Surplus or Deficit",
+    "Country": "USA",
+    "Unit": "Millions $"
+  },
+  {
+    "Indicator_ID": "EIA_CRUDE_STK",
+    "FRED_Code": "WCESTUS1",
+    "Hierarchy_Stage": "4. Look at Trade & Deficit",
+    "Economic_Side": "Commodity Side",
+    "Indicator_Name": "EIA Weekly Crude Oil Stocks",
+    "Country": "USA",
+    "Unit": "Thousand Bbl"
+  },
+  {
+    "Indicator_ID": "US_FED_RATE",
+    "FRED_Code": "FEDFUNDS",
+    "Hierarchy_Stage": "5. End with Policy (YDG)",
+    "Economic_Side": "Policy Side",
+    "Indicator_Name": "Fed Funds Effective Rate",
+    "Country": "USA",
+    "Unit": "%"
+  },
+  {
+    "Indicator_ID": "US_10Y_YIELD",
+    "FRED_Code": "DGS10",
+    "Hierarchy_Stage": "5. End with Policy (YDG)",
+    "Economic_Side": "Policy Side",
+    "Indicator_Name": "US 10-Year Treasury Yield",
+    "Country": "USA",
+    "Unit": "%"
+  },
+  {
+    "Indicator_ID": "IN_CPI_INDEX",
+    "FRED_Code": "INDCPIALLMINMEI",
+    "Hierarchy_Stage": "5. End with Policy (YDG)",
+    "Economic_Side": "International Side",
+    "Indicator_Name": "India CPI Inflation Index",
+    "Country": "India",
+    "Unit": "Index"
+  }
+]
