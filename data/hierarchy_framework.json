@@ -1,0 +1,86 @@
+[
+  {
+    "Step_Order": 1,
+    "Macro_Phase": "1. Early Signals",
+    "Indicator_Group": "ISM Manufacturing & Services PMI",
+    "Economic_Side": "Factory Side",
+    "Market_Interpretation": "Above 50 = Expansion; Leading signal for copper & industrial demand"
+  },
+  {
+    "Step_Order": 2,
+    "Macro_Phase": "1. Early Signals",
+    "Indicator_Group": "Durable Goods Orders",
+    "Economic_Side": "Factory Side",
+    "Market_Interpretation": "Measures business capital investment & long-term factory orders"
+  },
+  {
+    "Step_Order": 3,
+    "Macro_Phase": "1. Early Signals",
+    "Indicator_Group": "Housing Starts, Permits & Home Sales",
+    "Economic_Side": "Consumer Side",
+    "Market_Interpretation": "Rate-sensitive sector; first to slow when yields rise"
+  },
+  {
+    "Step_Order": 4,
+    "Macro_Phase": "1. Early Signals",
+    "Indicator_Group": "Initial Jobless Claims",
+    "Economic_Side": "Labor Side",
+    "Market_Interpretation": "Weekly real-time pulse of layoffs and labor tightness"
+  },
+  {
+    "Step_Order": 5,
+    "Macro_Phase": "2. Confirm Core Economy",
+    "Indicator_Group": "Real GDP Growth Rate",
+    "Economic_Side": "Core Economy",
+    "Market_Interpretation": "Broad economic output confirmation"
+  },
+  {
+    "Step_Order": 6,
+    "Macro_Phase": "2. Confirm Core Economy",
+    "Indicator_Group": "Non-Farm Payrolls (NFP) & JOLTS",
+    "Economic_Side": "Labor Side",
+    "Market_Interpretation": "Job creation strength; strong NFP boosts DXY & yields"
+  },
+  {
+    "Step_Order": 7,
+    "Macro_Phase": "2. Confirm Core Economy",
+    "Indicator_Group": "Unemployment Rate & Retail Sales",
+    "Economic_Side": "Consumer Side",
+    "Market_Interpretation": "Consumer spending power (70% of US GDP)"
+  },
+  {
+    "Step_Order": 8,
+    "Macro_Phase": "3. Check Inflation",
+    "Indicator_Group": "CPI, Core CPI, PPI & Core PCE",
+    "Economic_Side": "Inflation",
+    "Market_Interpretation": "Fed's primary policy trigger; hot inflation delays rate cuts"
+  },
+  {
+    "Step_Order": 9,
+    "Macro_Phase": "3. Check Inflation",
+    "Indicator_Group": "M2 Money Supply",
+    "Economic_Side": "Policy Side",
+    "Market_Interpretation": "System liquidity & long-term inflation fuel"
+  },
+  {
+    "Step_Order": 10,
+    "Macro_Phase": "4. Look at Trade & Deficit",
+    "Indicator_Group": "Balance of Trade & Fiscal Deficit",
+    "Economic_Side": "Government & Trade",
+    "Market_Interpretation": "Current account flows & Treasury issuance pressure"
+  },
+  {
+    "Step_Order": 11,
+    "Macro_Phase": "4. Look at Trade & Deficit",
+    "Indicator_Group": "EIA & API Crude Oil Inventories",
+    "Economic_Side": "Commodity Side",
+    "Market_Interpretation": "Energy supply-demand balance impacting inflation & INR"
+  },
+  {
+    "Step_Order": 12,
+    "Macro_Phase": "5. End with Policy (YDG)",
+    "Indicator_Group": "FOMC Rate, 10Y Yield, DXY, Gold & GSR",
+    "Economic_Side": "Policy & Market Impact",
+    "Market_Interpretation": "Final asset pricing: Yields & DXY drive Gold, Silver & Nifty"
+  }
+]
