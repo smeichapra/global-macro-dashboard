@@ -1,0 +1,56 @@
+[
+  {
+    "Lead_Lag_ID": "LL-01",
+    "Leading_Indicator": "China Manufacturing PMI",
+    "Lagging_Asset": "COMEX Copper & Nifty Metal",
+    "Typical_Lag": "2 - 4 Weeks",
+    "Correlation": "+0.78",
+    "Current_Signal": "China PMI 50.1 (Expanding)",
+    "Predicted_Next_Move": "BULLISH Copper & Indian Metals"
+  },
+  {
+    "Lead_Lag_ID": "LL-02",
+    "Leading_Indicator": "US 10-Year Treasury Yield",
+    "Lagging_Asset": "US Dollar Index (DXY)",
+    "Typical_Lag": "1 - 5 Days",
+    "Correlation": "+0.82",
+    "Current_Signal": "10Y Yield Elevated",
+    "Predicted_Next_Move": "BULLISH USD / DXY Support"
+  },
+  {
+    "Lead_Lag_ID": "LL-03",
+    "Leading_Indicator": "US Dollar Index (DXY) + Real Yields",
+    "Lagging_Asset": "COMEX Gold (GC) & Silver",
+    "Typical_Lag": "0 - 48 Hrs",
+    "Correlation": -0.85,
+    "Current_Signal": "Strong DXY & Sticky Yields",
+    "Predicted_Next_Move": "CAPPED / BEARISH Bullion Upside"
+  },
+  {
+    "Lead_Lag_ID": "LL-04",
+    "Leading_Indicator": "Building Permits & Housing Starts",
+    "Lagging_Asset": "US Core GDP & Fed Policy",
+    "Typical_Lag": "2 - 3 Qtrs",
+    "Correlation": "+0.74",
+    "Current_Signal": "Permits Cooling on High Rates",
+    "Predicted_Next_Move": "Future Fed Rate Cut Pressure"
+  },
+  {
+    "Lead_Lag_ID": "LL-05",
+    "Leading_Indicator": "Initial Jobless Claims (Weekly)",
+    "Lagging_Asset": "Non-Farm Payrolls (NFP)",
+    "Typical_Lag": "2 - 3 Weeks",
+    "Correlation": -0.76,
+    "Current_Signal": "Claims Tight Below 225K",
+    "Predicted_Next_Move": "Resilient Labor -> Hawkish Fed"
+  },
+  {
+    "Lead_Lag_ID": "LL-06",
+    "Leading_Indicator": "WTI Crude Oil & EIA Stocks",
+    "Lagging_Asset": "India CPI & USD/INR",
+    "Typical_Lag": "3 - 6 Weeks",
+    "Correlation": "+0.71",
+    "Current_Signal": "Crude Cooling / High Stocks",
+    "Predicted_Next_Move": "BULLISH INR & Aviation/OMC Stocks"
+  }
+]
