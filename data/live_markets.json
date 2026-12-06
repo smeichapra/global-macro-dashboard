@@ -1,6 +1,6 @@
 [
   {
-    "Timestamp_IST": "2026-12-06 06:55:50",
+    "Timestamp_IST": "2026-12-06 08:55:36",
     "Asset_Code": "DXY_ETF",
     "Asset_Name": "US Dollar Index (DXY Spot)",
     "Last_Price": 106.54,
@@ -9,7 +9,7 @@
     "Trading_Signal": "Bearish USD (-)"
   },
   {
-    "Timestamp_IST": "2026-12-06 06:55:50",
+    "Timestamp_IST": "2026-12-06 08:55:36",
     "Asset_Code": "GOLD",
     "Asset_Name": "Gold Spot ($/oz)",
     "Last_Price": 3746.63,
@@ -18,7 +18,7 @@
     "Trading_Signal": "Bullish Gold (+)"
   },
   {
-    "Timestamp_IST": "2026-12-06 06:55:50",
+    "Timestamp_IST": "2026-12-06 08:55:36",
     "Asset_Code": "SILVER",
     "Asset_Name": "Silver Spot ($/oz)",
     "Last_Price": 45.47,
@@ -27,7 +27,7 @@
     "Trading_Signal": "Bullish Silver (+)"
   },
   {
-    "Timestamp_IST": "2026-12-06 06:55:50",
+    "Timestamp_IST": "2026-12-06 08:55:36",
     "Asset_Code": "GSR",
     "Asset_Name": "Gold / Silver Ratio (GSR)",
     "Last_Price": 82.39,
@@ -36,7 +36,7 @@
     "Trading_Signal": "Neutral Zone"
   },
   {
-    "Timestamp_IST": "2026-12-06 06:55:50",
+    "Timestamp_IST": "2026-12-06 08:55:36",
     "Asset_Code": "CRUDE",
     "Asset_Name": "WTI Crude Oil ($/bbl)",
     "Last_Price": 70.68,
@@ -45,7 +45,7 @@
     "Trading_Signal": "Bearish Oil (-)"
   },
   {
-    "Timestamp_IST": "2026-12-06 06:55:50",
+    "Timestamp_IST": "2026-12-06 08:55:36",
     "Asset_Code": "COPPER",
     "Asset_Name": "Copper Spot ($/lb)",
     "Last_Price": 5.37,
@@ -54,7 +54,7 @@
     "Trading_Signal": "Bearish Copper (-)"
   },
   {
-    "Timestamp_IST": "2026-12-06 06:55:50",
+    "Timestamp_IST": "2026-12-06 08:55:36",
     "Asset_Code": "NATGAS",
     "Asset_Name": "Natural Gas ($/MMBtu)",
     "Last_Price": 2.3,
@@ -63,7 +63,7 @@
     "Trading_Signal": "Bearish Gas (-)"
   },
   {
-    "Timestamp_IST": "2026-12-06 06:55:50",
+    "Timestamp_IST": "2026-12-06 08:55:36",
     "Asset_Code": "USDINR",
     "Asset_Name": "USD / INR Exchange Rate",
     "Last_Price": 92.98,
@@ -72,7 +72,7 @@
     "Trading_Signal": "INR Under Pressure"
   },
   {
-    "Timestamp_IST": "2026-12-06 06:55:50",
+    "Timestamp_IST": "2026-12-06 08:55:36",
     "Asset_Code": "SENSEX",
     "Asset_Name": "India BSE Sensex",
     "Last_Price": 83796.94,
@@ -81,11 +81,11 @@
     "Trading_Signal": "Bullish India (+)"
   },
   {
-    "Timestamp_IST": "2026-12-06 06:55:50",
+    "Timestamp_IST": "2026-12-06 08:55:36",
     "Asset_Code": "BTCUSD",
     "Asset_Name": "Bitcoin Spot (Crypto)",
-    "Last_Price": 43360.7,
-    "Prev_Close": 43360.7,
+    "Last_Price": 44111.83,
+    "Prev_Close": 44111.83,
     "Change_Pct": 0,
     "Trading_Signal": "Crypto Neutral"
   }
