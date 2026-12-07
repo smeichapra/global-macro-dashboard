@@ -19,9 +19,9 @@
   },
   {
     "Scenario_Driver": "3. WTI Crude Oil ($/bbl Spot)",
-    "Current_Baseline": 69.5895,
+    "Current_Baseline": 69.08970000000001,
     "Your_Shock_Input (Edit Yellow)": 10,
-    "Simulated_New_Level": 79.5895,
+    "Simulated_New_Level": 79.08970000000001,
     "Impact_on_Gold_Silver": "Inflation Hedge Demand Supports Gold",
     "Impact_on_Inflation_Energy": "HIGH ENERGY INFLATION (+0.35% India CPI)",
     "Impact_on_INR_&_Nifty50": "LONG: ONGC, Oil India | SHORT: IndiGo, Asian Paints"
