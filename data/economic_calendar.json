@@ -70,10 +70,10 @@
     "Country": "China",
     "Impact": "Low",
     "Event_Name": "Foreign Exchange Reserves",
-    "Actual": "Pending",
+    "Actual": 3.384,
     "Forecast": 3.39,
     "Previous": 3.405,
-    "Market_Impact": "📈 If Higher: Copper, Crude & Metals ▲\n📉 If Lower: Metals & Crude ▼",
+    "Market_Impact": "📊 Impact (Lower): Metals & Crude ▼",
     "Source_URL": "https://stats.gov.cn",
     "KPI_Display_Badge": "🇨🇳 CN | 01:30 PM IST | Foreign Exchange Reserves"
   },
