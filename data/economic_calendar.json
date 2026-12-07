@@ -421,10 +421,10 @@
     "Country": "USA",
     "Impact": "Low",
     "Event_Name": "Consumer Credit Change",
-    "Actual": "Pending",
+    "Actual": 6.15,
     "Forecast": 14,
-    "Previous": 27.84,
-    "Market_Impact": "📈 If Higher: DXY ▲ | Gold & Metals ▼\n📉 If Lower: Gold, Silver & Nifty ▲ | DXY ▼",
+    "Previous": 26.09,
+    "Market_Impact": "📊 Impact (Lower): Gold, Silver & Nifty ▲ | DXY ▼",
     "Source_URL": "https://bls.gov",
     "KPI_Display_Badge": "🇺🇸 US | 01:30 AM IST | Consumer Credit Change"
   },
