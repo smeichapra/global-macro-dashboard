@@ -35848,9 +35848,23 @@
     "Country": "USA",
     "Actual_Value": 5.08,
     "Previous_Value": 5.07,
-    "Consensus_Forecast": 4.75,
-    "Surprise": 0.33,
+    "Consensus_Forecast": 5.07,
+    "Surprise": 0.01,
     "Change": 0.01,
+    "Unit": "%"
+  },
+  {
+    "Date": "2026-12-04",
+    "Indicator_ID": "US_10Y_YIELD",
+    "Hierarchy_Stage": "5. End with Policy (YDG)",
+    "Economic_Side": "Policy Side",
+    "Indicator_Name": "US 10-Year Treasury Yield",
+    "Country": "USA",
+    "Actual_Value": 5.01,
+    "Previous_Value": 5.08,
+    "Consensus_Forecast": 4.75,
+    "Surprise": 0.26,
+    "Change": -0.07,
     "Unit": "%"
   },
   {
