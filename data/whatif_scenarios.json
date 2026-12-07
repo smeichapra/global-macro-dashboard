@@ -1,9 +1,9 @@
 [
   {
     "Scenario_Driver": "1. US 10Y Treasury Yield (%)",
-    "Current_Baseline": 5.08,
+    "Current_Baseline": 5.01,
     "Your_Shock_Input (Edit Yellow)": 0.25,
-    "Simulated_New_Level": 5.33,
+    "Simulated_New_Level": 5.26,
     "Impact_on_Gold_Silver": "BEARISH Gold/Silver (Opportunity Cost Up)",
     "Impact_on_Inflation_Energy": "Tighter Financial Conditions; Growth Moderates",
     "Impact_on_INR_&_Nifty50": "FII Outflow Risk; Nifty Banks/IT Caution"
