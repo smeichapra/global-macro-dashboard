@@ -729,16 +729,16 @@
   },
   {
     "Event_Date": "2026-12-08T08:00:00.000Z",
-    "Time_IST": "06:45 PM",
+    "Time_IST": "05:45 PM",
     "Country": "USA",
     "Impact": "Medium",
     "Event_Name": "ADP Employment Change Weekly",
-    "Actual": "Pending",
+    "Actual": 16500,
     "Forecast": "-",
     "Previous": 21000,
     "Market_Impact": "📈 If Higher: DXY ▲ | Gold & Metals ▼\n📉 If Lower: Gold, Silver & Nifty ▲ | DXY ▼",
     "Source_URL": "https://bls.gov",
-    "KPI_Display_Badge": "🇺🇸 US | 06:45 PM IST | ADP Employment Change Weekly"
+    "KPI_Display_Badge": "🇺🇸 US | 05:45 PM IST | ADP Employment Change Weekly"
   },
   {
     "Event_Date": "2026-12-08T08:00:00.000Z",
@@ -3645,9 +3645,9 @@
     "Country": "USA",
     "Impact": "Medium",
     "Event_Name": "ADP Employment Change Weekly",
-    "Actual": "Pending",
+    "Actual": 9000,
     "Forecast": "-",
-    "Previous": "-",
+    "Previous": 9000,
     "Market_Impact": "📈 If Higher: DXY ▲ | Gold & Metals ▼\n📉 If Lower: Gold, Silver & Nifty ▲ | DXY ▼",
     "Source_URL": "https://bls.gov",
     "KPI_Display_Badge": "🇺🇸 US | 06:45 PM IST | ADP Employment Change Weekly"
@@ -6741,7 +6741,7 @@
     "Event_Name": "ADP Employment Change Weekly",
     "Actual": "Pending",
     "Forecast": "-",
-    "Previous": "-",
+    "Previous": 9000,
     "Market_Impact": "📈 If Higher: DXY ▲ | Gold & Metals ▼\n📉 If Lower: Gold, Silver & Nifty ▲ | DXY ▼",
     "Source_URL": "https://bls.gov",
     "KPI_Display_Badge": "🇺🇸 US | 06:45 PM IST | ADP Employment Change Weekly"
