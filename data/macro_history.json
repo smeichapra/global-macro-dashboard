@@ -35876,9 +35876,23 @@
     "Country": "USA",
     "Actual_Value": 5.01,
     "Previous_Value": 5.08,
+    "Consensus_Forecast": 5.08,
+    "Surprise": -0.07,
+    "Change": -0.07,
+    "Unit": "%"
+  },
+  {
+    "Date": "2026-12-07",
+    "Indicator_ID": "US_10Y_YIELD",
+    "Hierarchy_Stage": "5. End with Policy (YDG)",
+    "Economic_Side": "Policy Side",
+    "Indicator_Name": "US 10-Year Treasury Yield",
+    "Country": "USA",
+    "Actual_Value": 5.01,
+    "Previous_Value": 5.01,
     "Consensus_Forecast": 4.75,
     "Surprise": 0.26,
-    "Change": -0.07,
+    "Change": 0,
     "Unit": "%"
   },
   {
@@ -53102,6 +53116,20 @@
     "Unit": "%"
   },
   {
+    "Date": "2026-12-07",
+    "Indicator_ID": "US_2Y_YIELD",
+    "Hierarchy_Stage": "5. End with Policy (YDG)",
+    "Economic_Side": "Policy Side",
+    "Indicator_Name": "US 2-Year Treasury Yield",
+    "Country": "USA",
+    "Actual_Value": 4.79,
+    "Previous_Value": 4.79,
+    "Consensus_Forecast": 4.79,
+    "Surprise": 0,
+    "Change": 0,
+    "Unit": "%"
+  },
+  {
     "Date": "2022-01-03",
     "Indicator_ID": "US_REAL_10Y",
     "Hierarchy_Stage": "5. End with Policy (YDG)",
@@ -70319,6 +70347,20 @@
     "Consensus_Forecast": 2.95,
     "Surprise": -0.05,
     "Change": -0.05,
+    "Unit": "%"
+  },
+  {
+    "Date": "2026-12-07",
+    "Indicator_ID": "US_REAL_10Y",
+    "Hierarchy_Stage": "5. End with Policy (YDG)",
+    "Economic_Side": "Policy Side",
+    "Indicator_Name": "US 10Y Real Yield (TIPS)",
+    "Country": "USA",
+    "Actual_Value": 2.89,
+    "Previous_Value": 2.9,
+    "Consensus_Forecast": 2.9,
+    "Surprise": -0.01,
+    "Change": -0.01,
     "Unit": "%"
   },
   {
