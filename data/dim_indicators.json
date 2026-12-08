@@ -207,6 +207,33 @@
     "Unit": "%"
   },
   {
+    "Indicator_ID": "US_2Y_YIELD",
+    "FRED_Code": "DGS2",
+    "Hierarchy_Stage": "5. End with Policy (YDG)",
+    "Economic_Side": "Policy Side",
+    "Indicator_Name": "US 2-Year Treasury Yield",
+    "Country": "USA",
+    "Unit": "%"
+  },
+  {
+    "Indicator_ID": "US_REAL_10Y",
+    "FRED_Code": "DFII10",
+    "Hierarchy_Stage": "5. End with Policy (YDG)",
+    "Economic_Side": "Policy Side",
+    "Indicator_Name": "US 10Y Real Yield (TIPS)",
+    "Country": "USA",
+    "Unit": "%"
+  },
+  {
+    "Indicator_ID": "US_HY_SPREAD",
+    "FRED_Code": "BAMLH0A0HYM2",
+    "Hierarchy_Stage": "5. End with Policy (YDG)",
+    "Economic_Side": "Policy Side",
+    "Indicator_Name": "US High Yield OAS Spread",
+    "Country": "USA",
+    "Unit": "%"
+  },
+  {
     "Indicator_ID": "IN_CPI_INDEX",
     "FRED_Code": "INDCPIALLMINMEI",
     "Hierarchy_Stage": "5. End with Policy (YDG)",
