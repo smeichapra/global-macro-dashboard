@@ -2554,7 +2554,7 @@
     "Impact": "Low",
     "Event_Name": "WPI Inflation YoY",
     "Actual": "Pending",
-    "Forecast": 0.119,
+    "Forecast": 0.1195,
     "Previous": 0.1229,
     "Market_Impact": "📈 If Higher: Banks & Auto ▼\n📉 If Lower: BankNifty & Nifty ▲",
     "Source_URL": "https://mospi.gov.in",
