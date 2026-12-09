@@ -1,10 +1,10 @@
 [
   {
-    "Date": "2026-12-10T06:56:00.000Z",
-    "Market_Regime": "Risk On",
-    "Gold_Bias": "Bullish Gold",
+    "Date": "2026-12-10T08:56:00.000Z",
+    "Market_Regime": "Risk Off",
+    "Gold_Bias": "Bearish Gold",
     "USD_Bias": "Bullish USD",
-    "Risk_Mode": "Moderate Risk",
-    "Summary": "Regime: Risk On. Bullish USD & Bullish Gold. India Rank #1 (PMI 56.5) — Focus on IT, Pharma & High-Conviction MCX."
+    "Risk_Mode": "High Risk",
+    "Summary": "Regime: Risk Off. Bullish USD & Bearish Gold. India Rank #1 (PMI 56.5) — Focus on IT, Pharma & High-Conviction MCX."
   }
 ]
