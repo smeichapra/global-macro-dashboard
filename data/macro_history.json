@@ -3248,20 +3248,6 @@
     "Unit": "Thousands"
   },
   {
-    "Date": "2025-10-01",
-    "Indicator_ID": "US_EX_HOMES",
-    "Hierarchy_Stage": "1. Early Signals",
-    "Economic_Side": "Consumer Side",
-    "Indicator_Name": "Existing Home Sales",
-    "Country": "USA",
-    "Actual_Value": 4110000,
-    "Previous_Value": 4110000,
-    "Consensus_Forecast": 4110000,
-    "Surprise": 0,
-    "Change": 0,
-    "Unit": "Units"
-  },
-  {
     "Date": "2025-11-01",
     "Indicator_ID": "US_EX_HOMES",
     "Hierarchy_Stage": "1. Early Signals",
@@ -3269,10 +3255,10 @@
     "Indicator_Name": "Existing Home Sales",
     "Country": "USA",
     "Actual_Value": 4090000,
-    "Previous_Value": 4110000,
-    "Consensus_Forecast": 4110000,
-    "Surprise": -20000,
-    "Change": -20000,
+    "Previous_Value": 4090000,
+    "Consensus_Forecast": 4090000,
+    "Surprise": 0,
+    "Change": 0,
     "Unit": "Units"
   },
   {
@@ -3422,11 +3408,25 @@
     "Economic_Side": "Consumer Side",
     "Indicator_Name": "Existing Home Sales",
     "Country": "USA",
-    "Actual_Value": 3750000,
+    "Actual_Value": 3720000,
     "Previous_Value": 3970000,
     "Consensus_Forecast": 3970000,
-    "Surprise": -220000,
-    "Change": -220000,
+    "Surprise": -250000,
+    "Change": -250000,
+    "Unit": "Units"
+  },
+  {
+    "Date": "2026-11-01",
+    "Indicator_ID": "US_EX_HOMES",
+    "Hierarchy_Stage": "1. Early Signals",
+    "Economic_Side": "Consumer Side",
+    "Indicator_Name": "Existing Home Sales",
+    "Country": "USA",
+    "Actual_Value": 3490000,
+    "Previous_Value": 3720000,
+    "Consensus_Forecast": 3720000,
+    "Surprise": -230000,
+    "Change": -230000,
     "Unit": "Units"
   },
   {
@@ -81337,6 +81337,20 @@
     "Consensus_Forecast": 3.55,
     "Surprise": 0.08,
     "Change": 0.08,
+    "Unit": "%"
+  },
+  {
+    "Date": "2026-12-08",
+    "Indicator_ID": "US_HY_SPREAD",
+    "Hierarchy_Stage": "5. End with Policy (YDG)",
+    "Economic_Side": "Policy Side",
+    "Indicator_Name": "US High Yield OAS Spread",
+    "Country": "USA",
+    "Actual_Value": 3.6,
+    "Previous_Value": 3.63,
+    "Consensus_Forecast": 3.63,
+    "Surprise": -0.03,
+    "Change": -0.03,
     "Unit": "%"
   },
   {
