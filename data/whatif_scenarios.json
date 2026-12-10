@@ -10,18 +10,18 @@
   },
   {
     "Scenario_Driver": "2. US Dollar Index (DXY Spot)",
-    "Current_Baseline": 106.216,
+    "Current_Baseline": 106.997,
     "Your_Shock_Input (Edit Yellow)": 1,
-    "Simulated_New_Level": 107.216,
+    "Simulated_New_Level": 107.997,
     "Impact_on_Gold_Silver": "BEARISH COMEX Gold & Copper",
     "Impact_on_Inflation_Energy": "Global Imported Inflation Rises in EM",
     "Impact_on_INR_&_Nifty50": "USD/INR Weakens; IT/Pharma Gain"
   },
   {
     "Scenario_Driver": "3. WTI Crude Oil ($/bbl Spot)",
-    "Current_Baseline": 69.9822,
+    "Current_Baseline": 70.0128,
     "Your_Shock_Input (Edit Yellow)": 10,
-    "Simulated_New_Level": 79.9822,
+    "Simulated_New_Level": 80.0128,
     "Impact_on_Gold_Silver": "Inflation Hedge Demand Supports Gold",
     "Impact_on_Inflation_Energy": "HIGH ENERGY INFLATION (+0.35% India CPI)",
     "Impact_on_INR_&_Nifty50": "LONG: ONGC, Oil India | SHORT: IndiGo, Asian Paints"
