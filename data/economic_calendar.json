@@ -4140,7 +4140,7 @@
     "Impact": "High",
     "Event_Name": "Interest Rate",
     "Actual": "Pending",
-    "Forecast": "-",
+    "Forecast": 0.04,
     "Previous": 0.04,
     "Market_Impact": "📈 If Higher: EUR/GBP ▲ | DXY ▼ | Gold ▲\n📉 If Lower: EUR/GBP ▼ | DXY ▲ | Gold ▼",
     "Source_URL": "https://ons.gov.uk",
