@@ -707,7 +707,7 @@
     "Country": "United Kingdom",
     "Impact": "Low",
     "Event_Name": "LSEG/Ipsos Primary Consumer Sentiment Index",
-    "Actual": "Pending",
+    "Actual": 43.97,
     "Forecast": "-",
     "Previous": 43.95,
     "Market_Impact": "📈 If Higher: EUR/GBP ▲ | DXY ▼ | Gold ▲\n📉 If Lower: EUR/GBP ▼ | DXY ▲ | Gold ▼",
