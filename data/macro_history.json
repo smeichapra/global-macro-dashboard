@@ -17878,6 +17878,20 @@
     "Unit": "Millions $"
   },
   {
+    "Date": "2026-11-01",
+    "Indicator_ID": "US_FISCAL_DEF",
+    "Hierarchy_Stage": "4. Look at Trade & Deficit",
+    "Economic_Side": "Government Side",
+    "Indicator_Name": "Federal Surplus or Deficit",
+    "Country": "USA",
+    "Actual_Value": -182577.69847692,
+    "Previous_Value": -404063.54787759,
+    "Consensus_Forecast": -404063.54787759,
+    "Surprise": 221485.849,
+    "Change": 221485.849,
+    "Unit": "Millions $"
+  },
+  {
     "Date": "2022-01-01",
     "Indicator_ID": "US_FED_RATE",
     "Hierarchy_Stage": "5. End with Policy (YDG)",
@@ -35946,9 +35960,23 @@
     "Country": "USA",
     "Actual_Value": 5.01,
     "Previous_Value": 5.01,
-    "Consensus_Forecast": 4.75,
-    "Surprise": 0.26,
+    "Consensus_Forecast": 5.01,
+    "Surprise": 0,
     "Change": 0,
+    "Unit": "%"
+  },
+  {
+    "Date": "2026-12-09",
+    "Indicator_ID": "US_10Y_YIELD",
+    "Hierarchy_Stage": "5. End with Policy (YDG)",
+    "Economic_Side": "Policy Side",
+    "Indicator_Name": "US 10-Year Treasury Yield",
+    "Country": "USA",
+    "Actual_Value": 4.92,
+    "Previous_Value": 5.01,
+    "Consensus_Forecast": 4.75,
+    "Surprise": 0.17,
+    "Change": -0.09,
     "Unit": "%"
   },
   {
@@ -53200,6 +53228,20 @@
     "Unit": "%"
   },
   {
+    "Date": "2026-12-09",
+    "Indicator_ID": "US_2Y_YIELD",
+    "Hierarchy_Stage": "5. End with Policy (YDG)",
+    "Economic_Side": "Policy Side",
+    "Indicator_Name": "US 2-Year Treasury Yield",
+    "Country": "USA",
+    "Actual_Value": 4.78,
+    "Previous_Value": 4.83,
+    "Consensus_Forecast": 4.83,
+    "Surprise": -0.05,
+    "Change": -0.05,
+    "Unit": "%"
+  },
+  {
     "Date": "2022-01-03",
     "Indicator_ID": "US_REAL_10Y",
     "Hierarchy_Stage": "5. End with Policy (YDG)",
@@ -70445,6 +70487,20 @@
     "Consensus_Forecast": 2.89,
     "Surprise": -0.01,
     "Change": -0.01,
+    "Unit": "%"
+  },
+  {
+    "Date": "2026-12-09",
+    "Indicator_ID": "US_REAL_10Y",
+    "Hierarchy_Stage": "5. End with Policy (YDG)",
+    "Economic_Side": "Policy Side",
+    "Indicator_Name": "US 10Y Real Yield (TIPS)",
+    "Country": "USA",
+    "Actual_Value": 2.81,
+    "Previous_Value": 2.88,
+    "Consensus_Forecast": 2.88,
+    "Surprise": -0.07,
+    "Change": -0.07,
     "Unit": "%"
   },
   {
