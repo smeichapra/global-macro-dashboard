@@ -70504,20 +70504,6 @@
     "Unit": "%"
   },
   {
-    "Date": "2023-12-11",
-    "Indicator_ID": "US_HY_SPREAD",
-    "Hierarchy_Stage": "5. End with Policy (YDG)",
-    "Economic_Side": "Policy Side",
-    "Indicator_Name": "US High Yield OAS Spread",
-    "Country": "USA",
-    "Actual_Value": 3.79,
-    "Previous_Value": 3.79,
-    "Consensus_Forecast": 3.79,
-    "Surprise": 0,
-    "Change": 0,
-    "Unit": "%"
-  },
-  {
     "Date": "2023-12-12",
     "Indicator_ID": "US_HY_SPREAD",
     "Hierarchy_Stage": "5. End with Policy (YDG)",
@@ -70525,10 +70511,10 @@
     "Indicator_Name": "US High Yield OAS Spread",
     "Country": "USA",
     "Actual_Value": 3.76,
-    "Previous_Value": 3.79,
-    "Consensus_Forecast": 3.79,
-    "Surprise": -0.03,
-    "Change": -0.03,
+    "Previous_Value": 3.76,
+    "Consensus_Forecast": 3.76,
+    "Surprise": 0,
+    "Change": 0,
     "Unit": "%"
   },
   {
@@ -81505,6 +81491,20 @@
     "Consensus_Forecast": 3.6,
     "Surprise": 0.05,
     "Change": 0.05,
+    "Unit": "%"
+  },
+  {
+    "Date": "2026-12-10",
+    "Indicator_ID": "US_HY_SPREAD",
+    "Hierarchy_Stage": "5. End with Policy (YDG)",
+    "Economic_Side": "Policy Side",
+    "Indicator_Name": "US High Yield OAS Spread",
+    "Country": "USA",
+    "Actual_Value": 3.76,
+    "Previous_Value": 3.65,
+    "Consensus_Forecast": 3.65,
+    "Surprise": 0.11,
+    "Change": 0.11,
     "Unit": "%"
   },
   {
