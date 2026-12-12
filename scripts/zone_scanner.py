@@ -527,3 +527,22 @@ def main():
 
 if __name__ == "__main__":
     main()
+def main():
+    if os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch":
+        test_msg = (
+            f"🔥 <b>GLOBAL ZONE ALERT (TEST)</b>\n\n"
+            f"📌 <b>Asset:</b> <code>BITCOIN (BTC)</code> | <b>TF:</b> <code>15M</code>\n\n"
+            f"📊 <b>Zone:</b> <code>RBR ⚡Gap</code> | <b>GRADE A+</b>\n\n"
+            f"🔵 <b>Entry:</b> <code>98540.00</code>\n\n"
+            f"🛑 <b>Stop Loss:</b> <code>98310.00</code>\n\n"
+            f"🎯 <b>Target (1:3):</b> <code>99230.00</code>\n\n"
+            f"📰 <b>News:</b> ✅ SAFE\n\n"
+            f"🕒 <b>Zone Date &amp; Time (Legin):</b> <code>{datetime.now(IST).strftime('%Y-%m-%d %H:%M')} IST</code>\n\n"
+            f"🔗 <a href=\"{get_tv_chart_url('BINANCE:BTCUSDT', '15m')}\">View Chart</a>\n\n"
+            f"⚠️ <i>Disclaimer: Educational purpose only. Not financial advice; consult a SEBI-registered advisor before making any investment decisions.</i>"
+        )
+        send_tg(test_msg)
+        print("Manual test alert sent!")
+        return
+
+    now_ist = datetime.now(IST)
