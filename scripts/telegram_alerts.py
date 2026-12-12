@@ -357,9 +357,19 @@ def send_weekly_cftc_report(today_pretty, now_ist):
 def main():
     now = datetime.now(IST)
     dow = now.isoweekday()  # 1=Mon ... 6=Sat, 7=Sun
+    today_str = now.strftime("%Y-%m-%d")
+    today_pretty = now.strftime("%d %b %Y")
+    hhmm = int(now.strftime("%H%M"))
+    is_manual = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
+
+    if is_manual:
+        send_morning_summary(today_pretty)
+        return
+
     if dow == 7:
         print("Sunday: Skipping alerts.")
         return
+
 
     today_str = now.strftime("%Y-%m-%d")
     today_pretty = now.strftime("%d %b %Y")
