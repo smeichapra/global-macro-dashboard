@@ -151,14 +151,16 @@ def f_num(val, dec=2):
 
 def f_pct(val):
     return f"({'+' if val >= 0 else ''}{val:.2f}%)"
+    
 def send_morning_summary(today_pretty):
-        q = get_all_market_quotes()
+    q = get_all_market_quotes()
     sp, nq, dj, vx, ivx = q["SP:SPX"], q["NASDAQ:IXIC"], q["DJ:DJI"], q["CBOE:VIX"], q["NSE:INDIAVIX"]
-    nvda, msft, aapl = q["NASDAQ:NVDA"], q["NASDAQ:MSFT"], q["NASDAQ:AAPL"]
+    nvda, msft, aapl = q["NASDAQ:NVDA"], q["MSFT"], q["NASDAQ:AAPL"]
     meta, tsla, amzn = q["NASDAQ:META"], q["NASDAQ:TSLA"], q["NASDAQ:AMZN"]
     nk, dx, eu, uj = q["INDEX:NKY"], q["XETR:DAX"], q["FX:EURUSD"], q["FX:USDJPY"]
     yld, dxy, inr = q["TVC:US10Y"], q["TVC:DXY"], q["FX_IDC:USDINR"]
     gld, slv, oil, cop, nft = q["COMEX:GC1!"], q["COMEX:SI1!"], q["NYMEX:CL1!"], q["COMEX:HG1!"], q["NSE:NIFTY"]
+
 
     y2 = get_fred_latest("DGS2")
     real10 = get_fred_latest("DFII10")
@@ -285,8 +287,9 @@ def fetch_live_calendar(now_ist):
 
 
 def send_weekly_cftc_report(today_pretty, now_ist):
-        q = get_all_market_quotes()
+    q = get_all_market_quotes()
     sp, nq, nvda, msft, tsla, nft = q["SP:SPX"], q["NASDAQ:IXIC"], q["NASDAQ:NVDA"], q["NASDAQ:MSFT"], q["NASDAQ:TSLA"], q["NSE:NIFTY"]
+
 
     gift = get_gift_nifty(nft["price"], sp["pct"], nq["pct"])
     gift_pts = f"{'+' if gift['pts'] >= 0 else ''}{gift['pts']} pts"
