@@ -78,6 +78,17 @@
   },
   {
     "Report_Date": "2026-12-08T08:00:00.000Z",
+    "Asset_Group": "Currencies",
+    "Contract_Name": "BRITISH POUND - CHICAGO MERCANTILE EXCHANGE",
+    "Open_Interest": 321465,
+    "NonComm_Long": 88842,
+    "NonComm_Short": 99577,
+    "Net_Speculative": -10735,
+    "Weekly_Net_Chg": 25280,
+    "CFTC_Bias": "BULLISH (+)"
+  },
+  {
+    "Report_Date": "2026-12-08T08:00:00.000Z",
     "Asset_Group": "Energy",
     "Contract_Name": "WTI-PHYSICAL - NEW YORK MERCANTILE EXCHANGE",
     "Open_Interest": 1859819,
@@ -118,17 +129,6 @@
     "NonComm_Short": 49798,
     "Net_Speculative": 160260,
     "Weekly_Net_Chg": 9022,
-    "CFTC_Bias": "BULLISH (+)"
-  },
-  {
-    "Report_Date": "2026-12-08T08:00:00.000Z",
-    "Asset_Group": "Currencies",
-    "Contract_Name": "BRITISH POUND - CHICAGO MERCANTILE EXCHANGE",
-    "Open_Interest": 321465,
-    "NonComm_Long": 88842,
-    "NonComm_Short": 99577,
-    "Net_Speculative": -10735,
-    "Weekly_Net_Chg": 25280,
     "CFTC_Bias": "BULLISH (+)"
   },
   {
