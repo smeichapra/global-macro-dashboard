@@ -84,7 +84,7 @@ def fetch_json(url, headers=None, data=None):
 
 def get_tv_chart_url(tv_sym, tf):
     tf_map = {"3m": "3", "5m": "5", "15m": "15", "1h": "60", "4h": "240", "Daily": "1D", "Weekly": "1W", "Monthly": "1M"}
-    base = "https://www.tradingview" + ".com/chart/9EzCRfHA/"
+    base = "https://www.tradingview" + ".com/chart/"
     return f"{base}?symbol={urllib.parse.quote(tv_sym)}&interval={tf_map.get(tf, '60')}"
 
 def fetch_binance_candles(binance_sym, tf):
