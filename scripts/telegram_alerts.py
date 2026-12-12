@@ -68,18 +68,43 @@ def send_tg(html_text, reply_to=None):
     return first_id
 
 
-def get_yahoo_quote(symbol):
+def get_all_market_quotes():
+    tv_tickers = [
+        "SP:SPX", "NASDAQ:IXIC", "DJ:DJI", "CBOE:VIX", "NSE:INDIAVIX",
+        "NASDAQ:NVDA", "NASDAQ:MSFT", "NASDAQ:AAPL", "NASDAQ:META", "NASDAQ:TSLA", "NASDAQ:AMZN",
+        "INDEX:NKY", "XETR:DAX", "FX:EURUSD", "FX:USDJPY",
+        "TVC:US10Y", "TVC:DXY", "FX_IDC:USDINR",
+        "COMEX:GC1!", "COMEX:SI1!", "NYMEX:CL1!", "COMEX:HG1!", "NSE:NIFTY"
+    ]
+    out = {t: {"price": 0.0, "pct": 0.0} for t in tv_tickers}
     try:
-        base = "https://finance.yahoo" + ".com/v8/finance/chart/"
-        url = f"{base}{urllib.parse.quote(symbol)}?interval=1d&range=5d"
-        data = fetch_json(url)
-        meta = data["chart"]["result"][0]["meta"]
-        price = float(meta.get("regularMarketPrice", 0))
-        prev = float(meta.get("chartPreviousClose", price))
-        pct = ((price - prev) / prev * 100) if prev else 0.0
-        return {"price": price, "prev": prev, "pct": pct}
-    except Exception:
-        return {"price": 0.0, "prev": 0.0, "pct": 0.0}
+        tv_url = "https://scanner.tradingview" + ".com/global/scan"
+        payload = json.dumps({
+            "symbols": {"tickers": tv_tickers},
+            "columns": ["close", "change"]
+        }).encode("utf-8")
+        res = fetch_json(tv_url, {"Content-Type": "application/json"}, payload)
+        for row in res.get("data", []):
+            sym = row.get("s")
+            d = row.get("d", [])
+            if sym in out and len(d) >= 2 and d[0] is not None:
+                out[sym] = {"price": float(d[0]), "pct": float(d[1] or 0.0)}
+    except Exception as e:
+        print(f"TV Batch Error: {e}")
+
+    # India VIX backup scan (India endpoint)
+    if out["NSE:INDIAVIX"]["price"] == 0.0:
+        try:
+            in_url = "https://scanner.tradingview" + ".com/india/scan"
+            p_in = json.dumps({"symbols": {"tickers": ["NSE:INDIAVIX"]}, "columns": ["close", "change"]}).encode("utf-8")
+            r_in = fetch_json(in_url, {"Content-Type": "application/json"}, p_in)
+            d = r_in["data"][0]["d"]
+            if d and d[0]:
+                out["NSE:INDIAVIX"] = {"price": float(d[0]), "pct": float(d[1] or 0.0)}
+        except Exception:
+            pass
+    return out
+
 
 
 def get_fred_latest(series_id):
@@ -127,32 +152,13 @@ def f_num(val, dec=2):
 def f_pct(val):
     return f"({'+' if val >= 0 else ''}{val:.2f}%)"
 def send_morning_summary(today_pretty):
-    sp = get_yahoo_quote("^GSPC")
-    nq = get_yahoo_quote("^IXIC")
-    dj = get_yahoo_quote("^DJI")
-    vx = get_yahoo_quote("^VIX")
-    ivx = get_yahoo_quote("^INDIAVIX")
-
-    nvda = get_yahoo_quote("NVDA")
-    msft = get_yahoo_quote("MSFT")
-    aapl = get_yahoo_quote("AAPL")
-    meta = get_yahoo_quote("META")
-    tsla = get_yahoo_quote("TSLA")
-    amzn = get_yahoo_quote("AMZN")
-
-    nk = get_yahoo_quote("^N225")
-    dx = get_yahoo_quote("^GDAXI")
-    eu = get_yahoo_quote("EURUSD=X")
-    uj = get_yahoo_quote("JPY=X")
-
-    yld = get_yahoo_quote("^TNX")
-    dxy = get_yahoo_quote("DX-Y.NYB")
-    gld = get_yahoo_quote("GC=F")
-    slv = get_yahoo_quote("SI=F")
-    oil = get_yahoo_quote("CL=F")
-    cop = get_yahoo_quote("HG=F")
-    inr = get_yahoo_quote("INR=X")
-    nft = get_yahoo_quote("^NSEI")
+        q = get_all_market_quotes()
+    sp, nq, dj, vx, ivx = q["SP:SPX"], q["NASDAQ:IXIC"], q["DJ:DJI"], q["CBOE:VIX"], q["NSE:INDIAVIX"]
+    nvda, msft, aapl = q["NASDAQ:NVDA"], q["NASDAQ:MSFT"], q["NASDAQ:AAPL"]
+    meta, tsla, amzn = q["NASDAQ:META"], q["NASDAQ:TSLA"], q["NASDAQ:AMZN"]
+    nk, dx, eu, uj = q["INDEX:NKY"], q["XETR:DAX"], q["FX:EURUSD"], q["FX:USDJPY"]
+    yld, dxy, inr = q["TVC:US10Y"], q["TVC:DXY"], q["FX_IDC:USDINR"]
+    gld, slv, oil, cop, nft = q["COMEX:GC1!"], q["COMEX:SI1!"], q["NYMEX:CL1!"], q["COMEX:HG1!"], q["NSE:NIFTY"]
 
     y2 = get_fred_latest("DGS2")
     real10 = get_fred_latest("DFII10")
@@ -279,12 +285,9 @@ def fetch_live_calendar(now_ist):
 
 
 def send_weekly_cftc_report(today_pretty, now_ist):
-    sp = get_yahoo_quote("^GSPC")
-    nq = get_yahoo_quote("^IXIC")
-    nvda = get_yahoo_quote("NVDA")
-    msft = get_yahoo_quote("MSFT")
-    tsla = get_yahoo_quote("TSLA")
-    nft = get_yahoo_quote("^NSEI")
+        q = get_all_market_quotes()
+    sp, nq, nvda, msft, tsla, nft = q["SP:SPX"], q["NASDAQ:IXIC"], q["NASDAQ:NVDA"], q["NASDAQ:MSFT"], q["NASDAQ:TSLA"], q["NSE:NIFTY"]
+
     gift = get_gift_nifty(nft["price"], sp["pct"], nq["pct"])
     gift_pts = f"{'+' if gift['pts'] >= 0 else ''}{gift['pts']} pts"
 
