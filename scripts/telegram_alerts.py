@@ -155,7 +155,7 @@ def f_pct(val):
 def send_morning_summary(today_pretty):
     q = get_all_market_quotes()
     sp, nq, dj, vx, ivx = q["SP:SPX"], q["NASDAQ:IXIC"], q["DJ:DJI"], q["CBOE:VIX"], q["NSE:INDIAVIX"]
-    nvda, msft, aapl = q["NASDAQ:NVDA"], q["MSFT"], q["NASDAQ:AAPL"]
+    nvda, msft, aapl = q["NASDAQ:NVDA"], q["NASDAQ:MSFT"], q["NASDAQ:AAPL"]
     meta, tsla, amzn = q["NASDAQ:META"], q["NASDAQ:TSLA"], q["NASDAQ:AMZN"]
     nk, dx, eu, uj = q["INDEX:NKY"], q["XETR:DAX"], q["FX:EURUSD"], q["FX:USDJPY"]
     yld, dxy, inr = q["TVC:US10Y"], q["TVC:DXY"], q["FX_IDC:USDINR"]
