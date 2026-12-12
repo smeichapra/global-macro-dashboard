@@ -1,0 +1,43 @@
+name: SMEI Telegram Macro Alerts
+
+on:
+  schedule:
+    # Mon-Sat 07:35 AM IST (02:05 UTC) - Morning Global & US Summary
+    - cron: "5 2 * * 1-6"
+    # Saturday 09:05 AM IST (03:35 UTC) - Weekly CFTC & US Report
+    - cron: "35 3 * * 6"
+    # Mon-Fri 07:05 PM IST (13:35 UTC) - Evening Calendar Briefing
+    - cron: "35 13 * * 1-5"
+    # Mon-Fri High-Impact Data Release Windows (Every 15 mins from 4:30 PM to 12:15 AM IST)
+    - cron: "*/15 11-18 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-alerts:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run Telegram Alerts Engine
+        env:
+          TG_BOT_TOKEN_1: ${{ secrets.TG_BOT_TOKEN_1 }}
+          TG_CHAT_ID_1: ${{ secrets.TG_CHAT_ID_1 }}
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: python scripts/telegram_alerts.py
+
+      - name: Save Alert Deduplication State
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git add data/alert_state.json || true
+          git diff --cached --quiet || git commit -m "Update alert state"
+          git push
