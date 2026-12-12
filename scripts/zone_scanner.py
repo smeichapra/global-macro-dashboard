@@ -460,7 +460,7 @@ def scan_one_symbol(item, tf_configs, news_map):
 
 
 def main():
-if os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch":
+    if os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch":
         test_msg = (
             f"🔥 <b>GLOBAL ZONE ALERT (TEST)</b>\n\n"
             f"📌 <b>Asset:</b> <code>BITCOIN (BTC)</code> | <b>TF:</b> <code>15M</code>\n\n"
