@@ -1,0 +1,39 @@
+name: SMEI Global Zone Scanner Alerts
+
+on:
+  schedule:
+    # Intraday Scanner (3m, 5m, 15m, 1h) - Every 15 mins, 24/7 (Mon-Fri: All 30 | Sat-Sun: Crypto Only)
+    - cron: "*/15 * * * *"
+    # Swing & Positional Scanner (4h, Daily, Weekly, Monthly) - Every 4 hours, 24/7
+    - cron: "10 */4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scan-zones:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run Multi-Timeframe Zone Scanner
+        env:
+          TG_BOT_TOKEN_1: ${{ secrets.TG_BOT_TOKEN_1 }}
+          TG_CHAT_ID_1: ${{ secrets.TG_CHAT_ID_1 }}
+          SCAN_MODE: ${{ github.event.schedule == '10 */4 * * *' && 'swing' || 'intraday' }}
+        run: python scripts/zone_scanner.py
+
+      - name: Save Zone Alert & Cooldown State
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git add data/zone_alert_state.json || true
+          git diff --cached --quiet || git commit -m "Update zone scanner state"
+          git push
