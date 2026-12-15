@@ -5344,19 +5344,6 @@
   },
   {
     "Event_Date": "2026-12-25T08:00:00.000Z",
-    "Time_IST": "03:00 AM",
-    "Country": "USA",
-    "Impact": "Low",
-    "Event_Name": "Fed Balance Sheet",
-    "Actual": "Pending",
-    "Forecast": "-",
-    "Previous": 6.74311,
-    "Market_Impact": "📈 If Higher: DXY ▲ | Gold & Metals ▼\n📉 If Lower: Gold, Silver & Nifty ▲ | DXY ▼",
-    "Source_URL": "https://federalreserve.gov",
-    "KPI_Display_Badge": "🇺🇸 US | 03:00 AM IST | Fed Balance Sheet"
-  },
-  {
-    "Event_Date": "2026-12-25T08:00:00.000Z",
     "Time_IST": "05:00 AM",
     "Country": "Japan",
     "Impact": "Medium",
@@ -5571,7 +5558,7 @@
     "Event_Name": "Retail Sales YoY",
     "Actual": "Pending",
     "Forecast": "-",
-    "Previous": 0.036,
+    "Previous": 0.037,
     "Market_Impact": "📈 If Higher: Yen ▲ | Nifty & Global ▼\n📉 If Lower: Yen ▼ | Nifty & Global ▲",
     "Source_URL": "https://stat.go.jp",
     "KPI_Display_Badge": "🇯🇵 JP | 05:20 AM IST | Retail Sales YoY"
@@ -5965,6 +5952,19 @@
     "Market_Impact": "📈 If Higher: DXY ▲ | Gold & Metals ▼\n📉 If Lower: Gold, Silver & Nifty ▲ | DXY ▼",
     "Source_URL": "https://bls.gov",
     "KPI_Display_Badge": "🇺🇸 US | 11:30 PM IST | 5-Year Note Auction Total Accepted"
+  },
+  {
+    "Event_Date": "2026-12-29T08:00:00.000Z",
+    "Time_IST": "03:00 AM",
+    "Country": "USA",
+    "Impact": "Low",
+    "Event_Name": "Fed Balance Sheet",
+    "Actual": "Pending",
+    "Forecast": "-",
+    "Previous": 6.74311,
+    "Market_Impact": "📈 If Higher: DXY ▲ | Gold & Metals ▼\n📉 If Lower: Gold, Silver & Nifty ▲ | DXY ▼",
+    "Source_URL": "https://federalreserve.gov",
+    "KPI_Display_Badge": "🇺🇸 US | 03:00 AM IST | Fed Balance Sheet"
   },
   {
     "Event_Date": "2026-12-29T08:00:00.000Z",
