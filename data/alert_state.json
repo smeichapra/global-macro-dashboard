@@ -11,7 +11,11 @@
     "2026-12-16_ACT_United Kingdom_Inflation Rate YoY": true,
     "2026-12-16_ACT_USA_Retail Sales MoM": true,
     "2026-12-17_MORNING_SUMMARY": true,
-    "2026-12-17_ACT_United Kingdom_Interest Rate": true
+    "2026-12-17_ACT_United Kingdom_Interest Rate": true,
+    "2026-12-17_ACT_Eurozone_Deposit Facility Rate": true,
+    "2026-12-17_ACT_Eurozone_ECB Interest Rate Decision": true,
+    "2026-12-17_ACT_USA_Housing Starts": true,
+    "2026-12-17_ACT_USA_Building Permits Prel": true
   },
   "last_cal_msg": {}
 }
