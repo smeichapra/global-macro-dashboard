@@ -15,7 +15,9 @@
     "2026-12-17_ACT_Eurozone_Deposit Facility Rate": true,
     "2026-12-17_ACT_Eurozone_ECB Interest Rate Decision": true,
     "2026-12-17_ACT_USA_Housing Starts": true,
-    "2026-12-17_ACT_USA_Building Permits Prel": true
+    "2026-12-17_ACT_USA_Building Permits Prel": true,
+    "2026-12-18_MORNING_SUMMARY": true,
+    "2026-12-18_ACT_Japan_Inflation Rate YoY": true
   },
   "last_cal_msg": {}
 }
