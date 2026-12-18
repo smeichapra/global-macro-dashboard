@@ -1058,10 +1058,10 @@
     "Country": "Japan",
     "Impact": "High",
     "Event_Name": "Interest Rate",
-    "Actual": "Pending",
+    "Actual": 0.015,
     "Forecast": 0.015,
-    "Previous": "-",
-    "Market_Impact": "📈 If Higher: Yen ▲ | Nifty & Global ▼\n📉 If Lower: Yen ▼ | Nifty & Global ▲",
+    "Previous": 0.0125,
+    "Market_Impact": "📊 Impact (As Expected): Neutral ⚖️",
     "Source_URL": "https://boj.or.jp",
     "KPI_Display_Badge": "🇯🇵 JP | 08:00 AM IST | Interest Rate"
   },
