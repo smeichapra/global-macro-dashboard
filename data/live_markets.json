@@ -1,78 +1,78 @@
 [
   {
-    "Timestamp_IST": "2026-12-22 00:22:18",
+    "Timestamp_IST": "2026-12-22 04:22:01",
     "Asset_Code": "US10Y",
     "Asset_Name": "US 10-Year Treasury Yield (%)",
-    "Last_Price": 5.02,
+    "Last_Price": 5.01,
     "Prev_Close": 4.98,
-    "Change_Pct": 0.74,
+    "Change_Pct": 0.62,
     "Trading_Signal": "Yields Rising (+)"
   },
   {
-    "Timestamp_IST": "2026-12-22 00:22:18",
+    "Timestamp_IST": "2026-12-22 04:22:01",
     "Asset_Code": "DXY_ETF",
     "Asset_Name": "US Dollar Index (DXY Spot)",
-    "Last_Price": 105.36,
+    "Last_Price": 105.4,
     "Prev_Close": 105.72,
-    "Change_Pct": -0.34,
+    "Change_Pct": -0.3,
     "Trading_Signal": "Bearish USD (-)"
   },
   {
-    "Timestamp_IST": "2026-12-22 00:22:18",
+    "Timestamp_IST": "2026-12-22 04:22:01",
     "Asset_Code": "GOLD",
     "Asset_Name": "Gold Spot ($/oz)",
-    "Last_Price": 3583.12,
+    "Last_Price": 3577.93,
     "Prev_Close": 3607.09,
-    "Change_Pct": -0.66,
+    "Change_Pct": -0.81,
     "Trading_Signal": "Bearish Gold (-)"
   },
   {
-    "Timestamp_IST": "2026-12-22 00:22:18",
+    "Timestamp_IST": "2026-12-22 04:22:01",
     "Asset_Code": "SILVER",
     "Asset_Name": "Silver Spot ($/oz)",
-    "Last_Price": 41.45,
+    "Last_Price": 41.31,
     "Prev_Close": 41.98,
-    "Change_Pct": -1.25,
+    "Change_Pct": -1.58,
     "Trading_Signal": "Bearish Silver (-)"
   },
   {
-    "Timestamp_IST": "2026-12-22 00:22:18",
+    "Timestamp_IST": "2026-12-22 04:22:01",
     "Asset_Code": "GSR",
     "Asset_Name": "Gold / Silver Ratio (GSR)",
-    "Last_Price": 86.44,
+    "Last_Price": 86.61,
     "Prev_Close": 85.93,
-    "Change_Pct": 0.59,
+    "Change_Pct": 0.79,
     "Trading_Signal": "Silver Undervalued"
   },
   {
-    "Timestamp_IST": "2026-12-22 00:22:18",
+    "Timestamp_IST": "2026-12-22 04:22:01",
     "Asset_Code": "CRUDE",
     "Asset_Name": "WTI Crude Oil ($/bbl)",
-    "Last_Price": 70.09,
+    "Last_Price": 70.35,
     "Prev_Close": 69.68,
-    "Change_Pct": 0.6,
+    "Change_Pct": 0.97,
     "Trading_Signal": "Bullish Oil (+)"
   },
   {
-    "Timestamp_IST": "2026-12-22 00:22:18",
+    "Timestamp_IST": "2026-12-22 04:22:01",
     "Asset_Code": "COPPER",
     "Asset_Name": "Copper Spot ($/lb)",
     "Last_Price": 5.22,
     "Prev_Close": 5.18,
-    "Change_Pct": 0.8,
+    "Change_Pct": 0.83,
     "Trading_Signal": "Bullish Copper (+)"
   },
   {
-    "Timestamp_IST": "2026-12-22 00:22:18",
+    "Timestamp_IST": "2026-12-22 04:22:01",
     "Asset_Code": "NATGAS",
     "Asset_Name": "Natural Gas ($/MMBtu)",
-    "Last_Price": 2.35,
+    "Last_Price": 2.34,
     "Prev_Close": 2.34,
-    "Change_Pct": 0.39,
+    "Change_Pct": 0,
     "Trading_Signal": "Bullish Gas (+)"
   },
   {
-    "Timestamp_IST": "2026-12-22 00:22:18",
+    "Timestamp_IST": "2026-12-22 04:22:01",
     "Asset_Code": "NIFTY50",
     "Asset_Name": "India NSE Nifty 50",
     "Last_Price": 25562.55,
@@ -81,16 +81,16 @@
     "Trading_Signal": "Bearish Nifty (-)"
   },
   {
-    "Timestamp_IST": "2026-12-22 00:22:18",
+    "Timestamp_IST": "2026-12-22 04:22:01",
     "Asset_Code": "USDINR",
     "Asset_Name": "USD / INR Exchange Rate",
-    "Last_Price": 92.39,
-    "Prev_Close": 92.39,
+    "Last_Price": 92.38,
+    "Prev_Close": 92.38,
     "Change_Pct": 0,
     "Trading_Signal": "INR Under Pressure"
   },
   {
-    "Timestamp_IST": "2026-12-22 00:22:18",
+    "Timestamp_IST": "2026-12-22 04:22:01",
     "Asset_Code": "SENSEX",
     "Asset_Name": "India BSE Sensex",
     "Last_Price": 83277.82,
@@ -99,11 +99,11 @@
     "Trading_Signal": "Bearish India (-)"
   },
   {
-    "Timestamp_IST": "2026-12-22 00:22:18",
+    "Timestamp_IST": "2026-12-22 04:22:01",
     "Asset_Code": "BTCUSD",
     "Asset_Name": "Bitcoin Spot (Crypto)",
-    "Last_Price": 44771.6,
-    "Prev_Close": 44771.6,
+    "Last_Price": 45087.58,
+    "Prev_Close": 45087.58,
     "Change_Pct": 0,
     "Trading_Signal": "Crypto Neutral"
   }
