@@ -21,7 +21,11 @@
     "2026-12-18_ACT_Japan_Interest Rate": true,
     "2026-12-18_ACT_United Kingdom_Retail Sales MoM": true,
     "2026-12-19_MORNING_SUMMARY": true,
-    "2026-12-19_WEEKLY_REPORT": true
+    "2026-12-19_WEEKLY_REPORT": true,
+    "2026-12-21_EVENING_CAL": true
   },
-  "last_cal_msg": {}
+  "last_cal_msg": {
+    "date": "2026-12-21",
+    "msg_id": 231
+  }
 }
