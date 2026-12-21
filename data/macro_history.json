@@ -70854,48 +70854,6 @@
     "Unit": "%"
   },
   {
-    "Date": "2023-12-19",
-    "Indicator_ID": "US_HY_SPREAD",
-    "Hierarchy_Stage": "5. End with Policy (YDG)",
-    "Economic_Side": "Policy Side",
-    "Indicator_Name": "US High Yield OAS Spread",
-    "Country": "USA",
-    "Actual_Value": 3.46,
-    "Previous_Value": 3.46,
-    "Consensus_Forecast": 3.46,
-    "Surprise": 0,
-    "Change": 0,
-    "Unit": "%"
-  },
-  {
-    "Date": "2023-12-20",
-    "Indicator_ID": "US_HY_SPREAD",
-    "Hierarchy_Stage": "5. End with Policy (YDG)",
-    "Economic_Side": "Policy Side",
-    "Indicator_Name": "US High Yield OAS Spread",
-    "Country": "USA",
-    "Actual_Value": 3.43,
-    "Previous_Value": 3.46,
-    "Consensus_Forecast": 3.46,
-    "Surprise": -0.03,
-    "Change": -0.03,
-    "Unit": "%"
-  },
-  {
-    "Date": "2023-12-21",
-    "Indicator_ID": "US_HY_SPREAD",
-    "Hierarchy_Stage": "5. End with Policy (YDG)",
-    "Economic_Side": "Policy Side",
-    "Indicator_Name": "US High Yield OAS Spread",
-    "Country": "USA",
-    "Actual_Value": 3.41,
-    "Previous_Value": 3.43,
-    "Consensus_Forecast": 3.43,
-    "Surprise": -0.02,
-    "Change": -0.02,
-    "Unit": "%"
-  },
-  {
     "Date": "2023-12-22",
     "Indicator_ID": "US_HY_SPREAD",
     "Hierarchy_Stage": "5. End with Policy (YDG)",
@@ -70903,10 +70861,10 @@
     "Indicator_Name": "US High Yield OAS Spread",
     "Country": "USA",
     "Actual_Value": 3.39,
-    "Previous_Value": 3.41,
-    "Consensus_Forecast": 3.41,
-    "Surprise": -0.02,
-    "Change": -0.02,
+    "Previous_Value": 3.39,
+    "Consensus_Forecast": 3.39,
+    "Surprise": 0,
+    "Change": 0,
     "Unit": "%"
   },
   {
@@ -81855,6 +81813,20 @@
     "Consensus_Forecast": 3.89,
     "Surprise": -0.18,
     "Change": -0.18,
+    "Unit": "%"
+  },
+  {
+    "Date": "2026-12-18",
+    "Indicator_ID": "US_HY_SPREAD",
+    "Hierarchy_Stage": "5. End with Policy (YDG)",
+    "Economic_Side": "Policy Side",
+    "Indicator_Name": "US High Yield OAS Spread",
+    "Country": "USA",
+    "Actual_Value": 3.65,
+    "Previous_Value": 3.71,
+    "Consensus_Forecast": 3.71,
+    "Surprise": -0.06,
+    "Change": -0.06,
     "Unit": "%"
   },
   {
