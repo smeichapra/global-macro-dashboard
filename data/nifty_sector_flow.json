@@ -1,6 +1,6 @@
 [
   {
-    "Date": "2026-12-22T08:00:00.000Z",
+    "Date": "2026-12-23T08:00:00.000Z",
     "Sector": "Banking",
     "Ticker": "INDEXNSE:NIFTY_BANK",
     "Close": 62739,
@@ -12,7 +12,7 @@
     "Signal": "Selling"
   },
   {
-    "Date": "2026-12-22T08:00:00.000Z",
+    "Date": "2026-12-23T08:00:00.000Z",
     "Sector": "IT",
     "Ticker": "INDEXNSE:NIFTY_IT",
     "Close": 32772.1,
@@ -24,7 +24,7 @@
     "Signal": "Buying"
   },
   {
-    "Date": "2026-12-22T08:00:00.000Z",
+    "Date": "2026-12-23T08:00:00.000Z",
     "Sector": "Energy",
     "Ticker": "INDEXNSE:NIFTY_ENERGY",
     "Close": 36131.9,
@@ -36,7 +36,7 @@
     "Signal": "Selling"
   },
   {
-    "Date": "2026-12-22T08:00:00.000Z",
+    "Date": "2026-12-23T08:00:00.000Z",
     "Sector": "Auto",
     "Ticker": "INDEXNSE:NIFTY_AUTO",
     "Close": 28111.3,
@@ -48,7 +48,7 @@
     "Signal": "Selling"
   },
   {
-    "Date": "2026-12-22T08:00:00.000Z",
+    "Date": "2026-12-23T08:00:00.000Z",
     "Sector": "FMCG",
     "Ticker": "INDEXNSE:NIFTY_FMCG",
     "Close": 48290.85,
@@ -60,7 +60,7 @@
     "Signal": "Selling"
   },
   {
-    "Date": "2026-12-22T08:00:00.000Z",
+    "Date": "2026-12-23T08:00:00.000Z",
     "Sector": "Pharma",
     "Ticker": "INDEXNSE:NIFTY_PHARMA",
     "Close": 31460.85,
@@ -72,7 +72,7 @@
     "Signal": "Buying"
   },
   {
-    "Date": "2026-12-22T08:00:00.000Z",
+    "Date": "2026-12-23T08:00:00.000Z",
     "Sector": "Metal",
     "Ticker": "INDEXNSE:NIFTY_METAL",
     "Close": 11417.95,
@@ -84,7 +84,7 @@
     "Signal": "Selling"
   },
   {
-    "Date": "2026-12-22T08:00:00.000Z",
+    "Date": "2026-12-23T08:00:00.000Z",
     "Sector": "Infra",
     "Ticker": "INDEXNSE:NIFTY_INFRA",
     "Close": 9213.6,
@@ -96,7 +96,7 @@
     "Signal": "Selling"
   },
   {
-    "Date": "2026-12-22T08:00:00.000Z",
+    "Date": "2026-12-23T08:00:00.000Z",
     "Sector": "Realty",
     "Ticker": "INDEXNSE:NIFTY_REALTY",
     "Close": 924.45,
