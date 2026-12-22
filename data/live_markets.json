@@ -1,78 +1,78 @@
 [
   {
-    "Timestamp_IST": "2026-12-22 16:22:19",
+    "Timestamp_IST": "2026-12-22 20:22:00",
     "Asset_Code": "US10Y",
     "Asset_Name": "US 10-Year Treasury Yield (%)",
     "Last_Price": 5.01,
-    "Prev_Close": 4.98,
-    "Change_Pct": 0.62,
+    "Prev_Close": 5.01,
+    "Change_Pct": 0.02,
     "Trading_Signal": "Yields Rising (+)"
   },
   {
-    "Timestamp_IST": "2026-12-22 16:22:19",
+    "Timestamp_IST": "2026-12-22 20:22:00",
     "Asset_Code": "DXY_ETF",
     "Asset_Name": "US Dollar Index (DXY Spot)",
-    "Last_Price": 105.4,
-    "Prev_Close": 105.72,
-    "Change_Pct": -0.3,
+    "Last_Price": 105.29,
+    "Prev_Close": 105.4,
+    "Change_Pct": -0.1,
     "Trading_Signal": "Bearish USD (-)"
   },
   {
-    "Timestamp_IST": "2026-12-22 16:22:19",
+    "Timestamp_IST": "2026-12-22 20:22:00",
     "Asset_Code": "GOLD",
     "Asset_Name": "Gold Spot ($/oz)",
-    "Last_Price": 3577.93,
-    "Prev_Close": 3607.09,
-    "Change_Pct": -0.81,
+    "Last_Price": 3573.4,
+    "Prev_Close": 3577.93,
+    "Change_Pct": -0.13,
     "Trading_Signal": "Bearish Gold (-)"
   },
   {
-    "Timestamp_IST": "2026-12-22 16:22:19",
+    "Timestamp_IST": "2026-12-22 20:22:00",
     "Asset_Code": "SILVER",
     "Asset_Name": "Silver Spot ($/oz)",
-    "Last_Price": 41.31,
-    "Prev_Close": 41.98,
-    "Change_Pct": -1.58,
+    "Last_Price": 40.78,
+    "Prev_Close": 41.31,
+    "Change_Pct": -1.29,
     "Trading_Signal": "Bearish Silver (-)"
   },
   {
-    "Timestamp_IST": "2026-12-22 16:22:19",
+    "Timestamp_IST": "2026-12-22 20:22:00",
     "Asset_Code": "GSR",
     "Asset_Name": "Gold / Silver Ratio (GSR)",
-    "Last_Price": 86.61,
-    "Prev_Close": 85.93,
-    "Change_Pct": 0.79,
+    "Last_Price": 87.63,
+    "Prev_Close": 86.61,
+    "Change_Pct": 1.18,
     "Trading_Signal": "Silver Undervalued"
   },
   {
-    "Timestamp_IST": "2026-12-22 16:22:19",
+    "Timestamp_IST": "2026-12-22 20:22:00",
     "Asset_Code": "CRUDE",
     "Asset_Name": "WTI Crude Oil ($/bbl)",
-    "Last_Price": 70.35,
-    "Prev_Close": 69.68,
-    "Change_Pct": 0.97,
+    "Last_Price": 72.35,
+    "Prev_Close": 70.35,
+    "Change_Pct": 2.84,
     "Trading_Signal": "Bullish Oil (+)"
   },
   {
-    "Timestamp_IST": "2026-12-22 16:22:19",
+    "Timestamp_IST": "2026-12-22 20:22:00",
     "Asset_Code": "COPPER",
     "Asset_Name": "Copper Spot ($/lb)",
-    "Last_Price": 5.22,
-    "Prev_Close": 5.18,
-    "Change_Pct": 0.83,
-    "Trading_Signal": "Bullish Copper (+)"
+    "Last_Price": 5.19,
+    "Prev_Close": 5.22,
+    "Change_Pct": -0.58,
+    "Trading_Signal": "Bearish Copper (-)"
   },
   {
-    "Timestamp_IST": "2026-12-22 16:22:19",
+    "Timestamp_IST": "2026-12-22 20:22:00",
     "Asset_Code": "NATGAS",
     "Asset_Name": "Natural Gas ($/MMBtu)",
-    "Last_Price": 2.34,
+    "Last_Price": 2.39,
     "Prev_Close": 2.34,
-    "Change_Pct": 0,
+    "Change_Pct": 2.16,
     "Trading_Signal": "Bullish Gas (+)"
   },
   {
-    "Timestamp_IST": "2026-12-22 16:22:19",
+    "Timestamp_IST": "2026-12-22 20:22:00",
     "Asset_Code": "NIFTY50",
     "Asset_Name": "India NSE Nifty 50",
     "Last_Price": 25465.2,
@@ -81,16 +81,16 @@
     "Trading_Signal": "Bearish Nifty (-)"
   },
   {
-    "Timestamp_IST": "2026-12-22 16:22:19",
+    "Timestamp_IST": "2026-12-22 20:22:00",
     "Asset_Code": "USDINR",
     "Asset_Name": "USD / INR Exchange Rate",
-    "Last_Price": 92.81,
-    "Prev_Close": 92.81,
+    "Last_Price": 92.77,
+    "Prev_Close": 92.77,
     "Change_Pct": 0,
     "Trading_Signal": "INR Under Pressure"
   },
   {
-    "Timestamp_IST": "2026-12-22 16:22:19",
+    "Timestamp_IST": "2026-12-22 20:22:00",
     "Asset_Code": "SENSEX",
     "Asset_Name": "India BSE Sensex",
     "Last_Price": 82831.56,
@@ -99,11 +99,11 @@
     "Trading_Signal": "Bearish India (-)"
   },
   {
-    "Timestamp_IST": "2026-12-22 16:22:19",
+    "Timestamp_IST": "2026-12-22 20:22:00",
     "Asset_Code": "BTCUSD",
     "Asset_Name": "Bitcoin Spot (Crypto)",
-    "Last_Price": 45599.07,
-    "Prev_Close": 45599.07,
+    "Last_Price": 45367.11,
+    "Prev_Close": 45367.11,
     "Change_Pct": 0,
     "Trading_Signal": "Crypto Neutral"
   }
