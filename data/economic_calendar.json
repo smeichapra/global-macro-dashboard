@@ -3654,19 +3654,6 @@
   },
   {
     "Event_Date": "2027-01-05T08:00:00.000Z",
-    "Time_IST": "07:25 PM",
-    "Country": "USA",
-    "Impact": "Low",
-    "Event_Name": "Redbook YoY",
-    "Actual": "Pending",
-    "Forecast": "-",
-    "Previous": "-",
-    "Market_Impact": "📈 If Higher: DXY ▲ | Gold & Metals ▼\n📉 If Lower: Gold, Silver & Nifty ▲ | DXY ▼",
-    "Source_URL": "https://bls.gov",
-    "KPI_Display_Badge": "🇺🇸 US | 07:25 PM IST | Redbook YoY"
-  },
-  {
-    "Event_Date": "2027-01-05T08:00:00.000Z",
     "Time_IST": "08:30 PM",
     "Country": "USA",
     "Impact": "High",
