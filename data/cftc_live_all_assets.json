@@ -45,17 +45,6 @@
   },
   {
     "Report_Date": "2026-12-21T08:00:00.000Z",
-    "Asset_Group": "Currencies",
-    "Contract_Name": "EURO FX - CHICAGO MERCANTILE EXCHANGE",
-    "Open_Interest": 849851,
-    "NonComm_Long": 219442,
-    "NonComm_Short": 302521,
-    "Net_Speculative": -83079,
-    "Weekly_Net_Chg": -2785,
-    "CFTC_Bias": "BEARISH (-)"
-  },
-  {
-    "Report_Date": "2026-12-21T08:00:00.000Z",
     "Asset_Group": "Energy",
     "Contract_Name": "WTI-PHYSICAL - NEW YORK MERCANTILE EXCHANGE",
     "Open_Interest": 1826935,
@@ -130,6 +119,17 @@
     "Net_Speculative": 18371,
     "Weekly_Net_Chg": 754,
     "CFTC_Bias": "NEUTRAL"
+  },
+  {
+    "Report_Date": "2026-12-21T08:00:00.000Z",
+    "Asset_Group": "Currencies",
+    "Contract_Name": "EURO FX - CHICAGO MERCANTILE EXCHANGE",
+    "Open_Interest": 849851,
+    "NonComm_Long": 219442,
+    "NonComm_Short": 302521,
+    "Net_Speculative": -83079,
+    "Weekly_Net_Chg": -2785,
+    "CFTC_Bias": "BEARISH (-)"
   },
   {
     "Report_Date": "2026-12-21T08:00:00.000Z",
