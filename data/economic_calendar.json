@@ -356,10 +356,10 @@
     "Country": "USA",
     "Impact": "Medium",
     "Event_Name": "Chicago PMI",
-    "Actual": "Pending",
+    "Actual": 53.9,
     "Forecast": 56,
     "Previous": 57.4,
-    "Market_Impact": "📈 If Higher: DXY ▲ | Gold & Metals ▼\n📉 If Lower: Gold, Silver & Nifty ▲ | DXY ▼",
+    "Market_Impact": "📊 Impact (Lower): Gold, Silver & Nifty ▲ | DXY ▼",
     "Source_URL": "https://bls.gov",
     "KPI_Display_Badge": "🇺🇸 US | 08:15 PM IST | Chicago PMI"
   },
