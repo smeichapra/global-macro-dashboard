@@ -286,5 +286,23 @@
     "Indicator_Name": "Chicago Fed Financial Cond.",
     "Country": "USA",
     "Unit": "Index"
+  },
+  {
+    "Indicator_ID": "US_DXY_BROAD",
+    "FRED_Code": "DTWEXBGS",
+    "Hierarchy_Stage": "5. End with Policy (YDG)",
+    "Economic_Side": "Policy Side",
+    "Indicator_Name": "Trade Weighted US Dollar Index",
+    "Country": "USA",
+    "Unit": "Index"
+  },
+  {
+    "Indicator_ID": "US_SOFR",
+    "FRED_Code": "SOFR",
+    "Hierarchy_Stage": "5. End with Policy (YDG)",
+    "Economic_Side": "Policy Side",
+    "Indicator_Name": "Secured Overnight Financing Rate",
+    "Country": "USA",
+    "Unit": "%"
   }
 ]
