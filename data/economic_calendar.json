@@ -811,7 +811,7 @@
     "Country": "USA",
     "Impact": "Low",
     "Event_Name": "Fed Balance Sheet",
-    "Actual": "Pending",
+    "Actual": 6.75064,
     "Forecast": "-",
     "Previous": 6.75806,
     "Market_Impact": "📈 If Higher: DXY ▲ | Gold & Metals ▼\n📉 If Lower: Gold, Silver & Nifty ▲ | DXY ▼",
@@ -3023,7 +3023,7 @@
     "Event_Name": "Fed Balance Sheet",
     "Actual": "Pending",
     "Forecast": "-",
-    "Previous": 6.75806,
+    "Previous": 6.75064,
     "Market_Impact": "📈 If Higher: DXY ▲ | Gold & Metals ▼\n📉 If Lower: Gold, Silver & Nifty ▲ | DXY ▼",
     "Source_URL": "https://federalreserve.gov",
     "KPI_Display_Badge": "🇺🇸 US | 03:00 AM IST | Fed Balance Sheet"
@@ -5701,7 +5701,7 @@
     "Event_Name": "Fed Balance Sheet",
     "Actual": "Pending",
     "Forecast": "-",
-    "Previous": 6.75806,
+    "Previous": 6.75064,
     "Market_Impact": "📈 If Higher: DXY ▲ | Gold & Metals ▼\n📉 If Lower: Gold, Silver & Nifty ▲ | DXY ▼",
     "Source_URL": "https://federalreserve.gov",
     "KPI_Display_Badge": "🇺🇸 US | 03:00 AM IST | Fed Balance Sheet"
