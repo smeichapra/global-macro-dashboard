@@ -798,7 +798,7 @@
     "Country": "USA",
     "Impact": "Low",
     "Event_Name": "30-Year Mortgage Rate",
-    "Actual": "Pending",
+    "Actual": 0.0725,
     "Forecast": "-",
     "Previous": 0.0721,
     "Market_Impact": "📈 If Higher: DXY ▲ | Gold & Nifty ▼\n📉 If Lower: Gold, Silver & Nifty ▲ | DXY ▼",
@@ -3010,7 +3010,7 @@
     "Event_Name": "30-Year Mortgage Rate",
     "Actual": "Pending",
     "Forecast": "-",
-    "Previous": 0.0721,
+    "Previous": 0.0725,
     "Market_Impact": "📈 If Higher: DXY ▲ | Gold & Nifty ▼\n📉 If Lower: Gold, Silver & Nifty ▲ | DXY ▼",
     "Source_URL": "https://federalreserve.gov",
     "KPI_Display_Badge": "🇺🇸 US | 10:30 PM IST | 30-Year Mortgage Rate"
@@ -5688,7 +5688,7 @@
     "Event_Name": "30-Year Mortgage Rate",
     "Actual": "Pending",
     "Forecast": "-",
-    "Previous": 0.0721,
+    "Previous": 0.0725,
     "Market_Impact": "📈 If Higher: DXY ▲ | Gold & Nifty ▼\n📉 If Lower: Gold, Silver & Nifty ▲ | DXY ▼",
     "Source_URL": "https://federalreserve.gov",
     "KPI_Display_Badge": "🇺🇸 US | 10:30 PM IST | 30-Year Mortgage Rate"
