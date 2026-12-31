@@ -241,5 +241,50 @@
     "Indicator_Name": "India CPI Inflation Index",
     "Country": "India",
     "Unit": "Index"
+  },
+  {
+    "Indicator_ID": "US_2S10S",
+    "FRED_Code": "T10Y2Y",
+    "Hierarchy_Stage": "5. End with Policy (YDG)",
+    "Economic_Side": "Policy Side",
+    "Indicator_Name": "US 10Y-2Y Yield Curve Spread",
+    "Country": "USA",
+    "Unit": "%"
+  },
+  {
+    "Indicator_ID": "US_BREAKEVEN",
+    "FRED_Code": "T10YIE",
+    "Hierarchy_Stage": "3. Check Inflation",
+    "Economic_Side": "Inflation",
+    "Indicator_Name": "10Y Breakeven Inflation",
+    "Country": "USA",
+    "Unit": "%"
+  },
+  {
+    "Indicator_ID": "FED_LIQUIDITY",
+    "FRED_Code": "WALCL",
+    "Hierarchy_Stage": "3. Check Inflation",
+    "Economic_Side": "Policy Side",
+    "Indicator_Name": "Fed Total Assets (QT/QE)",
+    "Country": "USA",
+    "Unit": "Millions $"
+  },
+  {
+    "Indicator_ID": "US_SAHM_RULE",
+    "FRED_Code": "SAHMREALTIME",
+    "Hierarchy_Stage": "1. Early Signals",
+    "Economic_Side": "Labor Side",
+    "Indicator_Name": "Sahm Rule Recession Ind.",
+    "Country": "USA",
+    "Unit": "%"
+  },
+  {
+    "Indicator_ID": "US_NFCI",
+    "FRED_Code": "NFCI",
+    "Hierarchy_Stage": "5. End with Policy (YDG)",
+    "Economic_Side": "Policy Side",
+    "Indicator_Name": "Chicago Fed Financial Cond.",
+    "Country": "USA",
+    "Unit": "Index"
   }
 ]
