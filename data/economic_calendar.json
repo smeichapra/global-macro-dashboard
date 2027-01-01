@@ -525,7 +525,7 @@
     "Country": "India",
     "Impact": "Low",
     "Event_Name": "Foreign Exchange Reserves",
-    "Actual": "Pending",
+    "Actual": 702.43,
     "Forecast": "-",
     "Previous": 700.87,
     "Market_Impact": "📈 If Higher: Nifty, Banks & Infra ▲\n📉 If Lower: Nifty ▼ | IT & Pharma ▲",
@@ -2932,7 +2932,7 @@
     "Event_Name": "Foreign Exchange Reserves",
     "Actual": "Pending",
     "Forecast": "-",
-    "Previous": "-",
+    "Previous": 702.43,
     "Market_Impact": "📈 If Higher: Nifty, Banks & Infra ▲\n📉 If Lower: Nifty ▼ | IT & Pharma ▲",
     "Source_URL": "https://mospi.gov.in",
     "KPI_Display_Badge": "🇮🇳 IN | 05:00 PM IST | Foreign Exchange Reserves"
